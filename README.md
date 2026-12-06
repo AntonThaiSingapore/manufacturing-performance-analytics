@@ -1,8 +1,11 @@
 # Production Performance
 
 **Version 2.0 | Smart Manufacturing & Industrial AI portfolio**  
-**Status:** Local Linux implementation with a DuckDB ETL, seven Streamlit pages and automated acceptance tests.  
+**Status:** Live static showcase on Vercel, with a local Streamlit app and a DuckDB data pipeline.
+
 **Data:** Fictional coffee sachet packing facility. No real employer, machine or production data.
+
+[Open Showcase 01](https://manufacturing-01.antonthai.dev/)
 
 ## Run locally
 
@@ -18,6 +21,18 @@ python -m streamlit run app.py
 ```
 
 Open the [local dashboard](http://127.0.0.1:8501). It starts on Overview. The counter beside **Singapore Plant** shows the seconds until the next page. Each operational page shows seven daily frames at one second each. About displays for five seconds and returns to Overview. A bottom navigation button opens its page and pauses page rotation. **Resume rotation** starts the current page’s sequence from the beginning. Stop the dashboard before rebuilding the database.
+
+## Build the static showcase
+
+Run the following from the project root with the Python environment activated.
+
+```bash
+python -m src.etl
+python -m src.export_dashboard
+python -m http.server 8504 --bind 127.0.0.1 --directory dist
+```
+
+The exporter writes `dist/index.html` with the same seven pages, charts, and synthetic CSV downloads as Streamlit. Preview it at [http://127.0.0.1:8504](http://127.0.0.1:8504) and deploy the contents of `dist/` to the `manufacturing-01` Vercel project. Regenerate the export and redeploy whenever the data or dashboard changes.
 
 ## 1. Business objective
 
@@ -189,7 +204,7 @@ The reference controls come from an independent Python calculation on the source
 | Confirmed failures / failures per 100 asset-hours | 1,658 / 9.023416 |
 | MTBF / active MTTR / mean restoration | 11.082278 h / 19.092883 min / 25.443908 min |
 
-**33 automated tests passed on Linux.** The tests cover source hashes, keys, shift and break boundaries, repairs, rejects, weighted aggregation, repeated builds, scenario separation, and the seven-page interface. The UI tests reconcile all six animated series to SQL and check dates with no production. Chromium verified the frame timing, countdown, manual navigation and challenge CSV download. Every display and methodology view fit without scrolling at 1280 × 720, 390 × 844 and 360 × 640. The pinned Pandas and NumPy versions emit deprecation warnings during testing.
+**34 automated tests passed on Linux.** The tests cover source hashes, keys, shift and break boundaries, repairs, rejects, weighted aggregation, repeated builds, scenario separation, the seven-page interface, and parity between the static export and Streamlit. The UI tests reconcile all six animated series to SQL and check dates with no production. Chromium verified the frame timing, countdown, manual navigation and challenge CSV download. Every display and methodology view fit without scrolling at 1280 × 720, 390 × 844 and 360 × 640. The pinned Pandas and NumPy versions emit deprecation warnings during testing.
 
 ## 10. Workspace layout
 

@@ -4,8 +4,9 @@ from datetime import date, timedelta
 import pytest
 from streamlit.testing.v1 import AppTest
 
-from app import ABOUT_SECONDS, DAY_SECONDS, WINDOW_DAYS
 from src.config import ROOT
+from src.dashboard import ABOUT_SECONDS, DAY_SECONDS, WINDOW_DAYS
+from src.export_dashboard import export_dashboard
 from src.insights import Thresholds, evaluate
 from src.queries import Filters
 
@@ -19,6 +20,11 @@ def dashboard(database):
 
 def dashboard_doc(dashboard):
     return dashboard.get("iframe")[0].proto.srcdoc
+
+
+def test_static_export_matches_streamlit(dashboard, database, tmp_path):
+    exported = export_dashboard(database, tmp_path / "dist" / "index.html")
+    assert exported.read_text(encoding="utf-8") == dashboard_doc(dashboard)
 
 
 @pytest.fixture(scope="module")

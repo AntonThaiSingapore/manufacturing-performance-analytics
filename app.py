@@ -1,28 +1,13 @@
 """Serve the rotating Production Performance display from the local DuckDB baseline."""
 
 import os
-from datetime import timedelta
 from pathlib import Path
 
 import streamlit as st
 
 from src.config import DATABASE
-from src.methodology import challenge_payload
-from src.operations_pages import downtime, overview, products, rejects, reliability, shifts
+from src.dashboard import dashboard_payload
 from src.presentation import dashboard_html
-from src.queries import Analytics, Filters
-
-WINDOW_DAYS = 7
-DAY_SECONDS = 1
-ABOUT_SECONDS = 5
-PAGES = (
-    ("Overview", "Overview", overview),
-    ("Shifts", "OEE by shift", shifts),
-    ("Products", "OEE by product", products),
-    ("Rejects", "Primary reject reasons", rejects),
-    ("Downtime", "Downtime & loss analysis", downtime),
-    ("Reliability", "Equipment reliability", reliability),
-)
 
 
 def main():
@@ -32,17 +17,10 @@ def main():
         st.error("Build the local DuckDB database first with `python -m src.etl`.")
         return
 
-    with Analytics(database) as analytics:
-        _, latest, lookups = analytics.scope()
-        if latest is None:
-            st.info("The baseline contains no production dates.")
-            return
-        window = Filters(latest - timedelta(days=WINDOW_DAYS - 1), latest)
-        pages = [{"label": label, "title": title, **render(analytics, window, lookups)}
-                 for label, title, render in PAGES]
-        audit = challenge_payload(analytics)
-    pages.append({"label": "About", "title": "About & methodology"})
-    payload = {"pages": pages, "daySeconds": DAY_SECONDS, "aboutSeconds": ABOUT_SECONDS, "audit": audit}
+    payload = dashboard_payload(database)
+    if payload is None:
+        st.info("The baseline contains no production dates.")
+        return
 
     st.html("""
         <style>
