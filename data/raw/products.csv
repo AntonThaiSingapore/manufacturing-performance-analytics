@@ -1,0 +1,6 @@
+product_id,product_name,net_weight_g,ideal_cycle_time_sec
+P001,Classic 3-in-1 Coffee,20,0.75
+P002,Less Sugar 3-in-1 Coffee,18,0.75
+P003,Black Instant Coffee,3,0.6
+P004,White Coffee,35,1.0
+P005,Mocha Coffee,28,1.2

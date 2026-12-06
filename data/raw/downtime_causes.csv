@@ -1,0 +1,12 @@
+reason_code,downtime_cause,category,downtime_type
+D01,Film feeding / tracking issue,Equipment,Unplanned
+D02,Sealing jaw / heater fault,Equipment,Unplanned
+D03,Auger filler jam,Equipment,Unplanned
+D04,Product changeover,Setup,Planned
+D05,Film roll replacement,Setup,Planned
+D06,Powder material shortage,Material,Unplanned
+D07,Weight check / adjustment,Quality,Unplanned
+D08,Sensor / photoeye fault,Equipment,Unplanned
+D09,Compressed air interruption,Utility,Unplanned
+D10,Cleaning / sanitation during production,Sanitation,Planned
+D11,Downstream carton packing blockage,Flow,Unplanned

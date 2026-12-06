@@ -1,0 +1,68 @@
+file,column,description
+production_records.csv,production_id,Unique run ID (primary key)
+production_records.csv,production_date,Production shift start date (YYYY-MM-DD)
+production_records.csv,shift_id,"Shift key, joins shifts.csv"
+production_records.csv,line_id,"Packing line key, joins production_lines.csv"
+production_records.csv,product_id,"Product key, joins products.csv"
+production_records.csv,operator_id,"Assigned fictional operator key, joins operators.csv"
+production_records.csv,start_time,"Scheduled shift start, Singapore local time"
+production_records.csv,end_time,"Scheduled shift end, Singapore local time"
+production_records.csv,shift_duration_min,Gross shift duration in minutes
+production_records.csv,planned_break_min,Excluded scheduled break minutes
+production_records.csv,planned_run_time_min,"Gross shift duration minus scheduled break, minutes"
+production_records.csv,actual_run_time_min,"Planned run time minus logged downtime, minutes"
+production_records.csv,downtime_min,"Sum of linked downtime events, minutes"
+production_records.csv,ideal_cycle_time_sec,"Ideal time per sachet, seconds"
+production_records.csv,actual_cycle_time_sec,Actual run time in seconds divided by total output; rounded to six decimals
+production_records.csv,planned_output,Theoretical maximum sachets at ideal speed during planned run time
+production_records.csv,total_output,"All produced sachets, good and rejected"
+production_records.csv,good_count,First-pass accepted sachets
+production_records.csv,rejected_count,"Rejected sachets, no rework simulated"
+downtime_records.csv,downtime_id,Unique stop event ID (primary key)
+downtime_records.csv,production_id,"Parent production run ID, foreign key"
+downtime_records.csv,start_time,"Stop start timestamp, Singapore local time"
+downtime_records.csv,end_time,"Stop end timestamp, Singapore local time"
+downtime_records.csv,downtime_min,Event duration in minutes
+downtime_records.csv,reason_code,"Reason key, joins downtime_causes.csv"
+downtime_records.csv,downtime_cause,Recorded reason description
+downtime_records.csv,category,Reason category
+downtime_records.csv,downtime_type,Planned or Unplanned stop within planned production time
+products.csv,product_id,Unique product ID
+products.csv,product_name,Fictional product name
+products.csv,net_weight_g,Nominal grams per sachet
+products.csv,ideal_cycle_time_sec,Assumed ideal seconds per sachet
+production_lines.csv,line_id,Unique packing line ID
+production_lines.csv,line_name,Fictional packing line name
+production_lines.csv,machine_type,Generic machine type
+operators.csv,operator_id,Unique fictional operator ID
+operators.csv,operator_name,Fictional operator label
+shifts.csv,shift_id,Unique shift ID
+shifts.csv,shift_name,Shift label
+shifts.csv,start_clock,Local shift start HH:MM
+shifts.csv,end_clock,Local shift end HH:MM; night shift ends next day
+downtime_causes.csv,reason_code,Unique reason code
+downtime_causes.csv,downtime_cause,Recorded reason description
+downtime_causes.csv,category,Reason category
+downtime_causes.csv,downtime_type,Planned or Unplanned stop within planned production time
+maintenance_records.csv,maintenance_id,Unique maintenance ID (PK)
+maintenance_records.csv,downtime_id,Unique parent downtime event (FK); one corrective record per confirmed failure
+maintenance_records.csv,line_id,Line FK; must match parent run
+maintenance_records.csv,component_name,Simulated affected component
+maintenance_records.csv,failure_mode,Simulated confirmed failure mode
+maintenance_records.csv,failure_start_time,Local timestamp; equals downtime start
+maintenance_records.csv,repair_start_time,Local timestamp; active repair begins
+maintenance_records.csv,repair_end_time,Local timestamp; active repair ends
+maintenance_records.csv,production_resume_time,Local timestamp; equals downtime end
+maintenance_records.csv,response_time_min,"Failure to repair start, minutes"
+maintenance_records.csv,repair_duration_min,Active repair minutes
+maintenance_records.csv,verification_time_min,"Repair end to production resume, minutes"
+maintenance_records.csv,restoration_duration_min,"Failure to production resume, minutes"
+maintenance_records.csv,maintenance_action,Simulated corrective action
+maintenance_records.csv,maintenance_type,Corrective only
+maintenance_records.csv,failure_confirmed,1 indicates synthetic confirmed failure
+reject_causes.csv,reject_code,Reject reason PK
+reject_causes.csv,reject_cause,Mutually exclusive primary reason label
+reject_records.csv,reject_record_id,Unique reject bucket ID (PK)
+reject_records.csv,production_id,Parent run FK
+reject_records.csv,reject_code,Primary reason FK; unique per run and reason
+reject_records.csv,reject_count,Number of sachets with primary reason; no double counting

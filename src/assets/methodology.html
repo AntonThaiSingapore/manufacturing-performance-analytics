@@ -1,0 +1,105 @@
+<template id="about-template">
+<section class="about" aria-label="About and methodology">
+    <div class="about-nav" aria-label="Methodology sections">
+        <button type="button" class="desktop-tab" data-about-view="summary">Schema &amp; OEE</button>
+        <button type="button" class="compact-tab" data-about-view="schema">Schema</button>
+        <button type="button" class="compact-tab" data-about-view="formulas">OEE &amp; loss</button>
+        <button type="button" data-about-view="reliability">Reliability</button>
+        <button type="button" data-about-view="quality">Quality</button>
+        <button type="button" data-about-view="audit">Data quality</button>
+    </div>
+    <div class="about-main about-view" data-view="summary" data-compact-view="schema">
+        <section class="about-panel schema">
+            <h2>Plant data flow</h2>
+            <p class="pipeline"><span><b>Bronze</b> CSV</span> → <span><b>Silver</b> DuckDB</span> → <span><b>Gold</b> dashboard KPIs</span></p>
+            <svg viewBox="0 0 560 320" role="img" aria-label="Production lines, shifts, products and operators feed production runs. Runs link to reject buckets and downtime events. Downtime events link to corrective repairs.">
+                <defs>
+                    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                        <path d="M0 0L10 5L0 10Z" fill="#8bacd7"/>
+                    </marker>
+                </defs>
+                <g aria-hidden="true">
+                    <path class="edge" id="line-run" d="M68 64 V80 Q68 100 88 100 H222 V113"/>
+                    <path class="edge" id="shift-run" d="M208 64 V82 Q208 91 244 100 V113"/>
+                    <path class="edge" id="product-run" d="M348 64 V82 Q348 91 316 100 V113"/>
+                    <path class="edge" id="operator-run" d="M488 64 V80 Q488 100 468 100 H338 V113"/>
+                    <path class="edge" id="run-reject" d="M228 168 V181 Q217 193 184 193 H90 V214"/>
+                    <path class="edge" id="run-stop" d="M280 168 V214"/>
+                    <path class="edge" id="stop-repair" d="M360 241 H400"/>
+                    <path class="edge secondary" id="line-repair" d="M12 37 H6 V78 Q6 94 20 94 H50 V179 H475 V214"/>
+                    <path class="edge" id="reject-cause" d="M90 276 V270"/>
+                    <path class="edge" id="stop-cause" d="M280 276 V270"/>
+                    <circle class="flow-dot" r="3.5"><animateMotion dur="1.8s" begin="-0.5s" repeatCount="indefinite"><mpath href="#line-run"/></animateMotion></circle>
+                    <circle class="flow-dot" r="3.5"><animateMotion dur="1.4s" begin="-0.8s" repeatCount="indefinite"><mpath href="#shift-run"/></animateMotion></circle>
+                    <circle class="flow-dot" r="3.5"><animateMotion dur="1.5s" begin="-1.1s" repeatCount="indefinite"><mpath href="#product-run"/></animateMotion></circle>
+                    <circle class="flow-dot" r="3.5"><animateMotion dur="1.7s" begin="-1.2s" repeatCount="indefinite"><mpath href="#operator-run"/></animateMotion></circle>
+                    <circle class="flow-dot" r="3.5"><animateMotion dur="1.5s" begin="-0.6s" repeatCount="indefinite"><mpath href="#run-reject"/></animateMotion></circle>
+                    <circle class="flow-dot" r="3.5"><animateMotion dur="1.1s" begin="-0.4s" repeatCount="indefinite"><mpath href="#run-stop"/></animateMotion></circle>
+                    <circle class="flow-dot" r="3.5"><animateMotion dur="0.9s" begin="-0.4s" repeatCount="indefinite"><mpath href="#stop-repair"/></animateMotion></circle>
+                    <circle class="flow-dot" r="3"><animateMotion dur="2.7s" begin="-1.3s" repeatCount="indefinite"><mpath href="#line-repair"/></animateMotion></circle>
+                </g>
+                <g>
+                    <rect x="12" y="10" width="112" height="54"/><text x="68" y="32">Lines</text><text x="68" y="50" class="key">line_id</text>
+                    <rect x="152" y="10" width="112" height="54"/><text x="208" y="32">Shifts</text><text x="208" y="50" class="key">shift_id</text>
+                    <rect x="292" y="10" width="112" height="54"/><text x="348" y="32">Products</text><text x="348" y="50" class="key">product_id</text>
+                    <rect x="432" y="10" width="112" height="54"/><text x="488" y="32">Operators</text><text x="488" y="50" class="key">operator_id</text>
+                    <rect class="fact" x="201" y="114" width="158" height="54"/><text x="280" y="136">Production runs</text><text x="280" y="154" class="key">production_id</text>
+                    <rect class="quality" x="13" y="215" width="154" height="54"/><text x="90" y="237">Reject buckets</text><text x="90" y="255" class="key">reject_record_id</text>
+                    <rect class="stop" x="201" y="215" width="158" height="54"/><text x="280" y="237" class="long-name">Downtime events</text><text x="280" y="247" class="short-name">Downtime</text><text x="280" y="255" class="key">downtime_id</text>
+                    <rect class="quality" x="401" y="215" width="151" height="54"/><text x="476" y="237" class="long-name">Corrective repairs</text><text x="476" y="247" class="short-name">Repairs</text><text x="476" y="255" class="key">maintenance_id</text>
+                    <rect x="13" y="276" width="154" height="38"/><text x="90" y="300">Reject causes</text>
+                    <rect x="201" y="276" width="158" height="38"/><text x="280" y="300">Downtime causes</text>
+                </g>
+            </svg>
+        </section>
+        <section class="about-panel formula-panel">
+            <h2>OEE &amp; production loss</h2>
+            <div class="formula-defs">
+                <span><b>P</b> planned seconds</span><span><b>R</b> operating seconds</span>
+                <span><b>N</b> ideal cycle × total units</span><span><b>F</b> ideal cycle × good units</span>
+            </div>
+            <div class="formula-lines">
+                <div class="formula-chip"><small>Availability</small><math><mfrac><mrow><mo>∑</mo><mi>R</mi></mrow><mrow><mo>∑</mo><mi>P</mi></mrow></mfrac></math></div>
+                <div class="formula-chip"><small>Performance</small><math><mfrac><mrow><mo>∑</mo><mi>N</mi></mrow><mrow><mo>∑</mo><mi>R</mi></mrow></mfrac></math></div>
+                <div class="formula-chip"><small>Weighted quality</small><math><mfrac><mrow><mo>∑</mo><mi>F</mi></mrow><mrow><mo>∑</mo><mi>N</mi></mrow></mfrac></math></div>
+                <div class="formula-chip primary"><small>OEE</small><math><mfrac><mrow><mo>∑</mo><mi>F</mi></mrow><mrow><mo>∑</mo><mi>P</mi></mrow></mfrac></math></div>
+            </div>
+            <h3>Loss decomposition</h3>
+            <div class="formula-lines">
+                <div class="formula-chip"><small>Availability</small><math><msub><mi>L</mi><mi>A</mi></msub><mo>=</mo><mo>∑</mo><mo>(</mo><mi>P</mi><mo>−</mo><mi>R</mi><mo>)</mo></math></div>
+                <div class="formula-chip"><small>Performance</small><math><msub><mi>L</mi><mi>P</mi></msub><mo>=</mo><mo>∑</mo><mo>(</mo><mi>R</mi><mo>−</mo><mi>N</mi><mo>)</mo></math></div>
+                <div class="formula-chip"><small>Quality</small><math><msub><mi>L</mi><mi>Q</mi></msub><mo>=</mo><mo>∑</mo><mo>(</mo><mi>N</mi><mo>−</mo><mi>F</mi><mo>)</mo></math></div>
+                <div class="formula-chip"><small>Fully productive</small><math><mo>∑</mo><mi>F</mi></math></div>
+            </div>
+            <div class="equation"><small>Time balance</small><math><mo>∑</mo><mi>P</mi><mo>=</mo><msub><mi>L</mi><mi>A</mi></msub><mo>+</mo><msub><mi>L</mi><mi>P</mi></msub><mo>+</mo><msub><mi>L</mi><mi>Q</mi></msub><mo>+</mo><mo>∑</mo><mi>F</mi></math></div>
+        </section>
+    </div>
+    <section class="about-panel about-extra about-view" data-view="reliability" hidden>
+        <h2>Reliability calculations</h2>
+        <div class="formula-lines">
+            <div class="equation"><small>MTBF</small><math><mfrac><mtext>Operating asset-hours</mtext><mtext>Confirmed failures</mtext></mfrac></math></div>
+            <div class="equation"><small>Failures per 100 asset-hours</small><math><mn>100</mn><mo>×</mo><mfrac><mtext>Confirmed failures</mtext><mtext>Operating asset-hours</mtext></mfrac></math></div>
+            <div class="equation"><small>Active MTTR</small><math><mfrac><mtext>Active repair min</mtext><mtext>Completed repairs</mtext></mfrac></math></div>
+            <div class="equation"><small>Mean restoration</small><math><mfrac><mtext>Restoration min</mtext><mtext>Completed repairs</mtext></mfrac></math></div>
+            <div class="equation"><small>Mean response</small><math><mfrac><mtext>Response min</mtext><mtext>Completed repairs</mtext></mfrac></math></div>
+            <div class="equation"><small>Mean verification</small><math><mfrac><mtext>Verification min</mtext><mtext>Completed repairs</mtext></mfrac></math></div>
+        </div>
+        <p class="microcopy">D02 and D08 only. Restoration = response + active repair + verification. Zero denominators display as N/A.</p>
+    </section>
+    <section class="about-panel about-extra about-view" data-view="quality" hidden>
+        <h2>Quality and cause shares</h2>
+        <div class="formula-lines">
+            <div class="equation"><small>Unit yield</small><math><mfrac><mtext>Good units</mtext><mtext>Total units</mtext></mfrac></math></div>
+            <div class="equation"><small>Unit reject rate</small><math><mfrac><mtext>Rejected units</mtext><mtext>Total units</mtext></mfrac></math></div>
+            <div class="equation"><small>Reject reason share</small><math><mfrac><mtext>Units for reason</mtext><mtext>All rejected units</mtext></mfrac></math></div>
+            <div class="equation"><small>Cumulative reject share</small><math><mfrac><mtext>Running reject count</mtext><mtext>All rejected units</mtext></mfrac></math></div>
+            <div class="equation"><small>Downtime cause share</small><math><mfrac><mtext>Minutes for cause</mtext><mtext>All downtime minutes</mtext></mfrac></math></div>
+        </div>
+    </section>
+    <section class="about-panel about-extra about-view" data-view="audit" hidden>
+        <h2>Separate data quality challenge</h2>
+        <div id="audit-content"></div>
+    </section>
+    <p class="disclaimer">Disclaimer: All datasets displayed in this application are synthetic and provided for sample showcase purposes only.</p>
+</section>
+</template>

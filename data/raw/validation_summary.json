@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "production_records": 2817,
+  "downtime_records": 8900,
+  "production_days": 313,
+  "planned_minutes": 1267650,
+  "actual_run_minutes": 1102465,
+  "downtime_minutes": 165185,
+  "total_output": 78524445,
+  "good_count": 76792958,
+  "rejected_count": 1731487,
+  "availability_pct": 86.9692,
+  "performance_pct": 91.3081,
+  "quality_time_weighted_pct": 97.7929,
+  "quality_unit_yield_pct": 97.795,
+  "oee_pct": 77.6573,
+  "validation": "PASS: keys, foreign keys, shift uniqueness, counts, time reconciliation, event durations, no overlaps, break exclusions, cycle capacity, OEE identity"
+}

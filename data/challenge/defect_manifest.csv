@@ -1,0 +1,8 @@
+table,record_id,field,issue,expected_handling
+production_records,RUN-00001,row,exact_duplicate,Deduplicate identical rows
+production_records,RUN-00002,production_date,non_iso_date,Parse explicitly as DD/MM/YYYY
+production_records,RUN-00003,good_count,missing_derived_value,Derive total_output minus rejected_count
+production_records,RUN-00004,product_id,invalid_fk,Quarantine run and all dependent records; do not guess
+downtime_records,DT-000001,row,exact_duplicate,Deduplicate identical rows
+downtime_records,DT-000002,downtime_min,duration_mismatch,Derive from end minus start and reconcile parent
+downtime_records,DT-ORPHAN,production_id,orphan_fk,Quarantine event

@@ -1,0 +1,806 @@
+downtime_id,production_id,start_time,end_time,downtime_min,reason_code,downtime_cause,category,downtime_type
+DT-004382,RUN-01397,2025-07-01 06:00:00,2025-07-01 06:24:00,24,D04,Product changeover,Setup,Planned
+DT-004383,RUN-01397,2025-07-01 11:44:00,2025-07-01 12:02:00,18,D03,Auger filler jam,Equipment,Unplanned
+DT-004384,RUN-01397,2025-07-01 12:39:00,2025-07-01 13:06:00,27,D09,Compressed air interruption,Utility,Unplanned
+DT-004385,RUN-01397,2025-07-01 13:38:00,2025-07-01 13:43:00,5,D05,Film roll replacement,Setup,Planned
+DT-004392,RUN-01400,2025-07-01 16:58:00,2025-07-01 17:11:00,13,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-004393,RUN-01400,2025-07-01 17:53:00,2025-07-01 17:59:00,6,D05,Film roll replacement,Setup,Planned
+DT-004394,RUN-01400,2025-07-01 19:44:00,2025-07-01 19:55:00,11,D03,Auger filler jam,Equipment,Unplanned
+DT-004395,RUN-01400,2025-07-01 21:28:00,2025-07-01 21:57:00,29,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004402,RUN-01403,2025-07-01 22:01:00,2025-07-01 22:10:00,9,D03,Auger filler jam,Equipment,Unplanned
+DT-004403,RUN-01403,2025-07-01 22:20:00,2025-07-01 22:32:00,12,D06,Powder material shortage,Material,Unplanned
+DT-004404,RUN-01403,2025-07-01 22:59:00,2025-07-01 23:14:00,15,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004405,RUN-01403,2025-07-02 00:43:00,2025-07-02 00:52:00,9,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004406,RUN-01403,2025-07-02 01:30:00,2025-07-02 01:58:00,28,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004412,RUN-01406,2025-07-02 06:00:00,2025-07-02 06:25:00,25,D04,Product changeover,Setup,Planned
+DT-004413,RUN-01406,2025-07-02 07:51:00,2025-07-02 08:26:00,35,D06,Powder material shortage,Material,Unplanned
+DT-004414,RUN-01406,2025-07-02 09:19:00,2025-07-02 09:33:00,14,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004422,RUN-01409,2025-07-02 14:00:00,2025-07-02 14:31:00,31,D04,Product changeover,Setup,Planned
+DT-004423,RUN-01409,2025-07-02 15:00:00,2025-07-02 15:27:00,27,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004424,RUN-01409,2025-07-02 16:48:00,2025-07-02 17:12:00,24,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004425,RUN-01409,2025-07-02 17:34:00,2025-07-02 17:51:00,17,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004433,RUN-01412,2025-07-03 04:59:00,2025-07-03 05:34:00,35,D06,Powder material shortage,Material,Unplanned
+DT-004443,RUN-01415,2025-07-03 07:45:00,2025-07-03 08:04:00,19,D06,Powder material shortage,Material,Unplanned
+DT-004444,RUN-01415,2025-07-03 11:30:00,2025-07-03 11:48:00,18,D03,Auger filler jam,Equipment,Unplanned
+DT-004445,RUN-01415,2025-07-03 12:21:00,2025-07-03 12:39:00,18,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004446,RUN-01415,2025-07-03 12:49:00,2025-07-03 12:54:00,5,D05,Film roll replacement,Setup,Planned
+DT-004447,RUN-01415,2025-07-03 13:25:00,2025-07-03 13:44:00,19,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004452,RUN-01418,2025-07-03 15:46:00,2025-07-03 15:54:00,8,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004453,RUN-01418,2025-07-03 18:38:00,2025-07-03 18:45:00,7,D05,Film roll replacement,Setup,Planned
+DT-004459,RUN-01421,2025-07-04 00:53:00,2025-07-04 01:00:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004460,RUN-01421,2025-07-04 01:18:00,2025-07-04 01:26:00,8,D05,Film roll replacement,Setup,Planned
+DT-004468,RUN-01424,2025-07-04 10:38:00,2025-07-04 10:49:00,11,D03,Auger filler jam,Equipment,Unplanned
+DT-004469,RUN-01424,2025-07-04 11:05:00,2025-07-04 11:13:00,8,D05,Film roll replacement,Setup,Planned
+DT-004470,RUN-01424,2025-07-04 11:58:00,2025-07-04 12:09:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004471,RUN-01424,2025-07-04 12:31:00,2025-07-04 12:45:00,14,D03,Auger filler jam,Equipment,Unplanned
+DT-004472,RUN-01424,2025-07-04 13:27:00,2025-07-04 13:47:00,20,D03,Auger filler jam,Equipment,Unplanned
+DT-004481,RUN-01427,2025-07-04 14:30:00,2025-07-04 14:47:00,17,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004482,RUN-01427,2025-07-04 18:30:00,2025-07-04 19:03:00,33,D06,Powder material shortage,Material,Unplanned
+DT-004483,RUN-01427,2025-07-04 19:04:00,2025-07-04 19:29:00,25,D06,Powder material shortage,Material,Unplanned
+DT-004484,RUN-01427,2025-07-04 21:40:00,2025-07-04 21:54:00,14,D07,Weight check / adjustment,Quality,Unplanned
+DT-004491,RUN-01430,2025-07-04 22:18:00,2025-07-04 22:26:00,8,D05,Film roll replacement,Setup,Planned
+DT-004492,RUN-01430,2025-07-04 22:30:00,2025-07-04 22:38:00,8,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004493,RUN-01430,2025-07-04 23:50:00,2025-07-04 23:55:00,5,D05,Film roll replacement,Setup,Planned
+DT-004494,RUN-01430,2025-07-05 01:41:00,2025-07-05 01:53:00,12,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004495,RUN-01430,2025-07-05 04:13:00,2025-07-05 04:20:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004502,RUN-01433,2025-07-05 10:51:00,2025-07-05 10:58:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004503,RUN-01433,2025-07-05 11:09:00,2025-07-05 11:32:00,23,D03,Auger filler jam,Equipment,Unplanned
+DT-004508,RUN-01436,2025-07-05 14:00:00,2025-07-05 14:37:00,37,D04,Product changeover,Setup,Planned
+DT-004509,RUN-01436,2025-07-05 14:38:00,2025-07-05 14:55:00,17,D06,Powder material shortage,Material,Unplanned
+DT-004510,RUN-01436,2025-07-05 14:58:00,2025-07-05 15:14:00,16,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004511,RUN-01436,2025-07-05 19:01:00,2025-07-05 19:31:00,30,D03,Auger filler jam,Equipment,Unplanned
+DT-004512,RUN-01436,2025-07-05 19:38:00,2025-07-05 20:04:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004513,RUN-01436,2025-07-05 21:02:00,2025-07-05 21:30:00,28,D03,Auger filler jam,Equipment,Unplanned
+DT-004514,RUN-01436,2025-07-05 21:36:00,2025-07-05 21:45:00,9,D05,Film roll replacement,Setup,Planned
+DT-004520,RUN-01439,2025-07-05 22:56:00,2025-07-05 23:03:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004521,RUN-01439,2025-07-06 02:31:00,2025-07-06 03:03:00,32,D06,Powder material shortage,Material,Unplanned
+DT-004529,RUN-01442,2025-07-07 06:00:00,2025-07-07 06:42:00,42,D04,Product changeover,Setup,Planned
+DT-004530,RUN-01442,2025-07-07 12:34:00,2025-07-07 12:50:00,16,D03,Auger filler jam,Equipment,Unplanned
+DT-004531,RUN-01442,2025-07-07 13:14:00,2025-07-07 13:26:00,12,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-004537,RUN-01445,2025-07-07 15:48:00,2025-07-07 15:54:00,6,D05,Film roll replacement,Setup,Planned
+DT-004538,RUN-01445,2025-07-07 16:24:00,2025-07-07 16:32:00,8,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004539,RUN-01445,2025-07-07 21:32:00,2025-07-07 21:44:00,12,D05,Film roll replacement,Setup,Planned
+DT-004546,RUN-01448,2025-07-07 23:21:00,2025-07-07 23:41:00,20,D03,Auger filler jam,Equipment,Unplanned
+DT-004547,RUN-01448,2025-07-08 02:57:00,2025-07-08 03:22:00,25,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004552,RUN-01451,2025-07-08 06:00:00,2025-07-08 06:29:00,29,D04,Product changeover,Setup,Planned
+DT-004553,RUN-01451,2025-07-08 12:14:00,2025-07-08 12:30:00,16,D03,Auger filler jam,Equipment,Unplanned
+DT-004558,RUN-01454,2025-07-08 21:04:00,2025-07-08 21:16:00,12,D05,Film roll replacement,Setup,Planned
+DT-004565,RUN-01457,2025-07-08 22:00:00,2025-07-08 22:37:00,37,D04,Product changeover,Setup,Planned
+DT-004566,RUN-01457,2025-07-08 23:27:00,2025-07-08 23:41:00,14,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004567,RUN-01457,2025-07-09 00:30:00,2025-07-09 00:48:00,18,D07,Weight check / adjustment,Quality,Unplanned
+DT-004574,RUN-01460,2025-07-09 07:16:00,2025-07-09 07:36:00,20,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004575,RUN-01460,2025-07-09 11:50:00,2025-07-09 12:18:00,28,D06,Powder material shortage,Material,Unplanned
+DT-004583,RUN-01463,2025-07-09 20:08:00,2025-07-09 20:29:00,21,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-004584,RUN-01463,2025-07-09 21:04:00,2025-07-09 21:23:00,19,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004585,RUN-01463,2025-07-09 21:24:00,2025-07-09 21:34:00,10,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004586,RUN-01463,2025-07-09 21:41:00,2025-07-09 21:52:00,11,D05,Film roll replacement,Setup,Planned
+DT-004607,RUN-01472,2025-07-10 15:45:00,2025-07-10 15:57:00,12,D05,Film roll replacement,Setup,Planned
+DT-004608,RUN-01472,2025-07-10 17:27:00,2025-07-10 17:36:00,9,D05,Film roll replacement,Setup,Planned
+DT-004609,RUN-01472,2025-07-10 21:03:00,2025-07-10 21:24:00,21,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004614,RUN-01475,2025-07-10 23:41:00,2025-07-10 23:55:00,14,D03,Auger filler jam,Equipment,Unplanned
+DT-004615,RUN-01475,2025-07-11 00:01:00,2025-07-11 00:41:00,40,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004616,RUN-01475,2025-07-11 03:21:00,2025-07-11 03:38:00,17,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004622,RUN-01478,2025-07-11 06:01:00,2025-07-11 06:36:00,35,D06,Powder material shortage,Material,Unplanned
+DT-004623,RUN-01478,2025-07-11 06:50:00,2025-07-11 06:58:00,8,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-004624,RUN-01478,2025-07-11 11:09:00,2025-07-11 11:26:00,17,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004625,RUN-01478,2025-07-11 11:28:00,2025-07-11 11:37:00,9,D05,Film roll replacement,Setup,Planned
+DT-004632,RUN-01481,2025-07-11 14:16:00,2025-07-11 14:36:00,20,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004633,RUN-01481,2025-07-11 16:17:00,2025-07-11 16:40:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004634,RUN-01481,2025-07-11 17:18:00,2025-07-11 17:48:00,30,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004640,RUN-01484,2025-07-12 04:45:00,2025-07-12 05:07:00,22,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004649,RUN-01487,2025-07-12 06:00:00,2025-07-12 06:38:00,38,D04,Product changeover,Setup,Planned
+DT-004650,RUN-01487,2025-07-12 07:22:00,2025-07-12 07:32:00,10,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004651,RUN-01487,2025-07-12 11:07:00,2025-07-12 11:29:00,22,D03,Auger filler jam,Equipment,Unplanned
+DT-004658,RUN-01490,2025-07-12 16:07:00,2025-07-12 16:15:00,8,D03,Auger filler jam,Equipment,Unplanned
+DT-004659,RUN-01490,2025-07-12 20:08:00,2025-07-12 20:18:00,10,D07,Weight check / adjustment,Quality,Unplanned
+DT-004660,RUN-01490,2025-07-12 20:22:00,2025-07-12 20:47:00,25,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004665,RUN-01493,2025-07-12 22:00:00,2025-07-12 22:16:00,16,D04,Product changeover,Setup,Planned
+DT-004666,RUN-01493,2025-07-12 23:07:00,2025-07-12 23:21:00,14,D07,Weight check / adjustment,Quality,Unplanned
+DT-004667,RUN-01493,2025-07-13 03:08:00,2025-07-13 03:23:00,15,D06,Powder material shortage,Material,Unplanned
+DT-004668,RUN-01493,2025-07-13 04:55:00,2025-07-13 05:09:00,14,D07,Weight check / adjustment,Quality,Unplanned
+DT-004669,RUN-01493,2025-07-13 05:37:00,2025-07-13 05:46:00,9,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004680,RUN-01496,2025-07-14 13:20:00,2025-07-14 13:33:00,13,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004686,RUN-01499,2025-07-14 15:39:00,2025-07-14 16:03:00,24,D03,Auger filler jam,Equipment,Unplanned
+DT-004687,RUN-01499,2025-07-14 18:43:00,2025-07-14 19:05:00,22,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004688,RUN-01499,2025-07-14 19:05:00,2025-07-14 19:14:00,9,D05,Film roll replacement,Setup,Planned
+DT-004689,RUN-01499,2025-07-14 20:41:00,2025-07-14 21:02:00,21,D06,Powder material shortage,Material,Unplanned
+DT-004702,RUN-01502,2025-07-14 22:00:00,2025-07-14 22:37:00,37,D04,Product changeover,Setup,Planned
+DT-004703,RUN-01502,2025-07-15 00:57:00,2025-07-15 01:18:00,21,D11,Downstream carton packing blockage,Flow,Unplanned
+DT-004704,RUN-01502,2025-07-15 01:26:00,2025-07-15 01:39:00,13,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004705,RUN-01502,2025-07-15 02:36:00,2025-07-15 03:02:00,26,D06,Powder material shortage,Material,Unplanned
+DT-004706,RUN-01502,2025-07-15 03:48:00,2025-07-15 04:16:00,28,D03,Auger filler jam,Equipment,Unplanned
+DT-004707,RUN-01502,2025-07-15 04:52:00,2025-07-15 05:08:00,16,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004711,RUN-01505,2025-07-15 06:00:00,2025-07-15 06:35:00,35,D04,Product changeover,Setup,Planned
+DT-004712,RUN-01505,2025-07-15 07:56:00,2025-07-15 08:19:00,23,D06,Powder material shortage,Material,Unplanned
+DT-004713,RUN-01505,2025-07-15 09:07:00,2025-07-15 09:32:00,25,D06,Powder material shortage,Material,Unplanned
+DT-004714,RUN-01505,2025-07-15 10:35:00,2025-07-15 10:53:00,18,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004715,RUN-01505,2025-07-15 12:10:00,2025-07-15 12:28:00,18,D03,Auger filler jam,Equipment,Unplanned
+DT-004721,RUN-01508,2025-07-15 15:07:00,2025-07-15 15:23:00,16,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004722,RUN-01508,2025-07-15 20:20:00,2025-07-15 20:41:00,21,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004723,RUN-01508,2025-07-15 21:05:00,2025-07-15 21:31:00,26,D03,Auger filler jam,Equipment,Unplanned
+DT-004734,RUN-01511,2025-07-15 22:00:00,2025-07-15 22:42:00,42,D04,Product changeover,Setup,Planned
+DT-004735,RUN-01511,2025-07-15 22:46:00,2025-07-15 22:55:00,9,D05,Film roll replacement,Setup,Planned
+DT-004736,RUN-01511,2025-07-15 23:13:00,2025-07-15 23:32:00,19,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004737,RUN-01511,2025-07-15 23:41:00,2025-07-15 23:51:00,10,D07,Weight check / adjustment,Quality,Unplanned
+DT-004738,RUN-01511,2025-07-16 00:08:00,2025-07-16 00:30:00,22,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004739,RUN-01511,2025-07-16 00:44:00,2025-07-16 01:10:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004749,RUN-01514,2025-07-16 06:00:00,2025-07-16 06:39:00,39,D04,Product changeover,Setup,Planned
+DT-004750,RUN-01514,2025-07-16 08:40:00,2025-07-16 08:54:00,14,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004751,RUN-01514,2025-07-16 10:30:00,2025-07-16 10:39:00,9,D05,Film roll replacement,Setup,Planned
+DT-004752,RUN-01514,2025-07-16 10:41:00,2025-07-16 11:00:00,19,D06,Powder material shortage,Material,Unplanned
+DT-004753,RUN-01514,2025-07-16 11:01:00,2025-07-16 11:19:00,18,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004754,RUN-01514,2025-07-16 11:36:00,2025-07-16 11:43:00,7,D07,Weight check / adjustment,Quality,Unplanned
+DT-004755,RUN-01514,2025-07-16 12:25:00,2025-07-16 12:40:00,15,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004756,RUN-01514,2025-07-16 13:11:00,2025-07-16 13:29:00,18,D03,Auger filler jam,Equipment,Unplanned
+DT-004762,RUN-01517,2025-07-16 14:00:00,2025-07-16 14:30:00,30,D04,Product changeover,Setup,Planned
+DT-004763,RUN-01517,2025-07-16 19:37:00,2025-07-16 19:51:00,14,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-004764,RUN-01517,2025-07-16 21:01:00,2025-07-16 21:30:00,29,D03,Auger filler jam,Equipment,Unplanned
+DT-004765,RUN-01517,2025-07-16 21:31:00,2025-07-16 21:48:00,17,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004775,RUN-01520,2025-07-17 02:38:00,2025-07-17 03:02:00,24,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004776,RUN-01520,2025-07-17 04:40:00,2025-07-17 05:03:00,23,D03,Auger filler jam,Equipment,Unplanned
+DT-004777,RUN-01520,2025-07-17 05:07:00,2025-07-17 05:19:00,12,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004778,RUN-01520,2025-07-17 05:20:00,2025-07-17 05:25:00,5,D05,Film roll replacement,Setup,Planned
+DT-004790,RUN-01526,2025-07-17 16:33:00,2025-07-17 17:00:00,27,D03,Auger filler jam,Equipment,Unplanned
+DT-004791,RUN-01526,2025-07-17 18:35:00,2025-07-17 18:40:00,5,D05,Film roll replacement,Setup,Planned
+DT-004792,RUN-01526,2025-07-17 18:42:00,2025-07-17 19:09:00,27,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-004797,RUN-01529,2025-07-18 03:47:00,2025-07-18 04:08:00,21,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004798,RUN-01529,2025-07-18 04:12:00,2025-07-18 04:19:00,7,D07,Weight check / adjustment,Quality,Unplanned
+DT-004799,RUN-01529,2025-07-18 04:40:00,2025-07-18 05:04:00,24,D03,Auger filler jam,Equipment,Unplanned
+DT-004807,RUN-01532,2025-07-18 12:41:00,2025-07-18 13:04:00,23,D11,Downstream carton packing blockage,Flow,Unplanned
+DT-004814,RUN-01535,2025-07-18 19:28:00,2025-07-18 19:34:00,6,D11,Downstream carton packing blockage,Flow,Unplanned
+DT-004815,RUN-01535,2025-07-18 20:57:00,2025-07-18 21:21:00,24,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004822,RUN-01538,2025-07-18 23:47:00,2025-07-19 00:00:00,13,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004823,RUN-01538,2025-07-19 03:16:00,2025-07-19 03:42:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004830,RUN-01541,2025-07-19 06:00:00,2025-07-19 06:42:00,42,D04,Product changeover,Setup,Planned
+DT-004831,RUN-01541,2025-07-19 06:49:00,2025-07-19 06:59:00,10,D05,Film roll replacement,Setup,Planned
+DT-004832,RUN-01541,2025-07-19 07:10:00,2025-07-19 07:40:00,30,D03,Auger filler jam,Equipment,Unplanned
+DT-004833,RUN-01541,2025-07-19 08:56:00,2025-07-19 09:08:00,12,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004834,RUN-01541,2025-07-19 12:16:00,2025-07-19 12:23:00,7,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004841,RUN-01544,2025-07-19 14:00:00,2025-07-19 14:15:00,15,D04,Product changeover,Setup,Planned
+DT-004842,RUN-01544,2025-07-19 18:38:00,2025-07-19 18:54:00,16,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004843,RUN-01544,2025-07-19 19:29:00,2025-07-19 19:57:00,28,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-004844,RUN-01544,2025-07-19 20:09:00,2025-07-19 20:20:00,11,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004845,RUN-01544,2025-07-19 20:29:00,2025-07-19 20:44:00,15,D03,Auger filler jam,Equipment,Unplanned
+DT-004853,RUN-01547,2025-07-20 03:06:00,2025-07-20 03:20:00,14,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004854,RUN-01547,2025-07-20 03:51:00,2025-07-20 04:17:00,26,D06,Powder material shortage,Material,Unplanned
+DT-004860,RUN-01550,2025-07-21 06:25:00,2025-07-21 06:34:00,9,D03,Auger filler jam,Equipment,Unplanned
+DT-004861,RUN-01550,2025-07-21 06:55:00,2025-07-21 07:09:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004862,RUN-01550,2025-07-21 07:54:00,2025-07-21 08:06:00,12,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004872,RUN-01553,2025-07-21 21:28:00,2025-07-21 21:42:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004881,RUN-01556,2025-07-21 22:08:00,2025-07-21 22:22:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004882,RUN-01556,2025-07-22 00:51:00,2025-07-22 01:02:00,11,D06,Powder material shortage,Material,Unplanned
+DT-004883,RUN-01556,2025-07-22 03:46:00,2025-07-22 04:00:00,14,D03,Auger filler jam,Equipment,Unplanned
+DT-004884,RUN-01556,2025-07-22 04:13:00,2025-07-22 04:30:00,17,D07,Weight check / adjustment,Quality,Unplanned
+DT-004885,RUN-01556,2025-07-22 04:32:00,2025-07-22 04:55:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004893,RUN-01559,2025-07-22 06:00:00,2025-07-22 06:16:00,16,D04,Product changeover,Setup,Planned
+DT-004894,RUN-01559,2025-07-22 06:20:00,2025-07-22 06:39:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004895,RUN-01559,2025-07-22 06:56:00,2025-07-22 07:23:00,27,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004896,RUN-01559,2025-07-22 10:30:00,2025-07-22 11:01:00,31,D06,Powder material shortage,Material,Unplanned
+DT-004897,RUN-01559,2025-07-22 11:02:00,2025-07-22 11:15:00,13,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004905,RUN-01562,2025-07-22 14:00:00,2025-07-22 14:16:00,16,D04,Product changeover,Setup,Planned
+DT-004906,RUN-01562,2025-07-22 14:16:00,2025-07-22 14:35:00,19,D06,Powder material shortage,Material,Unplanned
+DT-004907,RUN-01562,2025-07-22 15:11:00,2025-07-22 15:42:00,31,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004908,RUN-01562,2025-07-22 15:50:00,2025-07-22 16:11:00,21,D03,Auger filler jam,Equipment,Unplanned
+DT-004909,RUN-01562,2025-07-22 16:26:00,2025-07-22 16:41:00,15,D07,Weight check / adjustment,Quality,Unplanned
+DT-004910,RUN-01562,2025-07-22 16:54:00,2025-07-22 17:24:00,30,D06,Powder material shortage,Material,Unplanned
+DT-004911,RUN-01562,2025-07-22 20:51:00,2025-07-22 21:03:00,12,D05,Film roll replacement,Setup,Planned
+DT-004916,RUN-01565,2025-07-23 03:36:00,2025-07-23 03:48:00,12,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004917,RUN-01565,2025-07-23 04:11:00,2025-07-23 04:24:00,13,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004918,RUN-01565,2025-07-23 04:52:00,2025-07-23 05:18:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004919,RUN-01565,2025-07-23 05:39:00,2025-07-23 05:48:00,9,D05,Film roll replacement,Setup,Planned
+DT-004922,RUN-01568,2025-07-23 11:35:00,2025-07-23 11:49:00,14,D07,Weight check / adjustment,Quality,Unplanned
+DT-004923,RUN-01568,2025-07-23 12:18:00,2025-07-23 12:42:00,24,D11,Downstream carton packing blockage,Flow,Unplanned
+DT-004924,RUN-01568,2025-07-23 13:00:00,2025-07-23 13:21:00,21,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004932,RUN-01571,2025-07-23 15:29:00,2025-07-23 15:41:00,12,D03,Auger filler jam,Equipment,Unplanned
+DT-004941,RUN-01574,2025-07-23 22:00:00,2025-07-23 22:28:00,28,D04,Product changeover,Setup,Planned
+DT-004942,RUN-01574,2025-07-23 23:00:00,2025-07-23 23:21:00,21,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004943,RUN-01574,2025-07-23 23:30:00,2025-07-23 23:39:00,9,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004944,RUN-01574,2025-07-24 02:49:00,2025-07-24 03:07:00,18,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004951,RUN-01577,2025-07-24 07:10:00,2025-07-24 07:26:00,16,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004952,RUN-01577,2025-07-24 08:20:00,2025-07-24 08:44:00,24,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004953,RUN-01577,2025-07-24 09:51:00,2025-07-24 10:00:00,9,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-004954,RUN-01577,2025-07-24 11:29:00,2025-07-24 11:34:00,5,D05,Film roll replacement,Setup,Planned
+DT-004961,RUN-01580,2025-07-24 15:04:00,2025-07-24 15:23:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004962,RUN-01580,2025-07-24 17:27:00,2025-07-24 17:52:00,25,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-004963,RUN-01580,2025-07-24 21:39:00,2025-07-24 21:47:00,8,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-004969,RUN-01583,2025-07-24 23:28:00,2025-07-24 23:52:00,24,D03,Auger filler jam,Equipment,Unplanned
+DT-004970,RUN-01583,2025-07-25 00:30:00,2025-07-25 00:46:00,16,D03,Auger filler jam,Equipment,Unplanned
+DT-004971,RUN-01583,2025-07-25 01:28:00,2025-07-25 01:37:00,9,D06,Powder material shortage,Material,Unplanned
+DT-004972,RUN-01583,2025-07-25 02:46:00,2025-07-25 02:55:00,9,D07,Weight check / adjustment,Quality,Unplanned
+DT-004973,RUN-01583,2025-07-25 03:11:00,2025-07-25 03:22:00,11,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004981,RUN-01586,2025-07-25 08:23:00,2025-07-25 08:31:00,8,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-004982,RUN-01586,2025-07-25 09:11:00,2025-07-25 09:18:00,7,D07,Weight check / adjustment,Quality,Unplanned
+DT-004983,RUN-01586,2025-07-25 11:12:00,2025-07-25 11:37:00,25,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-004990,RUN-01589,2025-07-25 14:00:00,2025-07-25 14:33:00,33,D04,Product changeover,Setup,Planned
+DT-004991,RUN-01589,2025-07-25 15:19:00,2025-07-25 15:30:00,11,D05,Film roll replacement,Setup,Planned
+DT-004992,RUN-01589,2025-07-25 15:33:00,2025-07-25 15:48:00,15,D07,Weight check / adjustment,Quality,Unplanned
+DT-004993,RUN-01589,2025-07-25 17:21:00,2025-07-25 17:29:00,8,D05,Film roll replacement,Setup,Planned
+DT-004994,RUN-01589,2025-07-25 19:52:00,2025-07-25 20:09:00,17,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005003,RUN-01592,2025-07-26 02:30:00,2025-07-26 02:47:00,17,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005004,RUN-01592,2025-07-26 03:21:00,2025-07-26 03:33:00,12,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005008,RUN-01595,2025-07-26 06:00:00,2025-07-26 06:35:00,35,D04,Product changeover,Setup,Planned
+DT-005012,RUN-01598,2025-07-26 19:04:00,2025-07-26 19:26:00,22,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005013,RUN-01598,2025-07-26 19:27:00,2025-07-26 19:44:00,17,D06,Powder material shortage,Material,Unplanned
+DT-005014,RUN-01598,2025-07-26 19:46:00,2025-07-26 20:15:00,29,D03,Auger filler jam,Equipment,Unplanned
+DT-005015,RUN-01598,2025-07-26 20:18:00,2025-07-26 20:28:00,10,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005016,RUN-01598,2025-07-26 20:52:00,2025-07-26 21:05:00,13,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005024,RUN-01601,2025-07-27 01:38:00,2025-07-27 01:59:00,21,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005025,RUN-01601,2025-07-27 02:40:00,2025-07-27 03:02:00,22,D06,Powder material shortage,Material,Unplanned
+DT-005026,RUN-01601,2025-07-27 03:02:00,2025-07-27 03:18:00,16,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005027,RUN-01601,2025-07-27 03:18:00,2025-07-27 03:32:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005028,RUN-01601,2025-07-27 04:23:00,2025-07-27 04:31:00,8,D06,Powder material shortage,Material,Unplanned
+DT-005029,RUN-01601,2025-07-27 04:33:00,2025-07-27 04:42:00,9,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005030,RUN-01601,2025-07-27 05:35:00,2025-07-27 05:49:00,14,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005039,RUN-01604,2025-07-28 06:00:00,2025-07-28 06:38:00,38,D04,Product changeover,Setup,Planned
+DT-005040,RUN-01604,2025-07-28 08:31:00,2025-07-28 08:52:00,21,D11,Downstream carton packing blockage,Flow,Unplanned
+DT-005041,RUN-01604,2025-07-28 10:33:00,2025-07-28 10:51:00,18,D07,Weight check / adjustment,Quality,Unplanned
+DT-005042,RUN-01604,2025-07-28 11:37:00,2025-07-28 11:55:00,18,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005052,RUN-01607,2025-07-28 14:00:00,2025-07-28 14:23:00,23,D04,Product changeover,Setup,Planned
+DT-005053,RUN-01607,2025-07-28 15:13:00,2025-07-28 15:36:00,23,D03,Auger filler jam,Equipment,Unplanned
+DT-005054,RUN-01607,2025-07-28 18:40:00,2025-07-28 18:49:00,9,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005055,RUN-01607,2025-07-28 19:18:00,2025-07-28 19:49:00,31,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005056,RUN-01607,2025-07-28 20:41:00,2025-07-28 20:54:00,13,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005057,RUN-01607,2025-07-28 21:08:00,2025-07-28 21:15:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005066,RUN-01610,2025-07-29 02:37:00,2025-07-29 02:47:00,10,D07,Weight check / adjustment,Quality,Unplanned
+DT-005067,RUN-01610,2025-07-29 02:49:00,2025-07-29 03:05:00,16,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005068,RUN-01610,2025-07-29 04:14:00,2025-07-29 04:31:00,17,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005075,RUN-01613,2025-07-29 10:34:00,2025-07-29 10:57:00,23,D06,Powder material shortage,Material,Unplanned
+DT-005076,RUN-01613,2025-07-29 11:04:00,2025-07-29 11:15:00,11,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005077,RUN-01613,2025-07-29 11:32:00,2025-07-29 11:42:00,10,D05,Film roll replacement,Setup,Planned
+DT-005078,RUN-01613,2025-07-29 13:19:00,2025-07-29 13:43:00,24,D03,Auger filler jam,Equipment,Unplanned
+DT-005086,RUN-01616,2025-07-29 15:25:00,2025-07-29 15:51:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005087,RUN-01616,2025-07-29 20:48:00,2025-07-29 21:00:00,12,D03,Auger filler jam,Equipment,Unplanned
+DT-005092,RUN-01619,2025-07-29 22:00:00,2025-07-29 22:06:00,6,D07,Weight check / adjustment,Quality,Unplanned
+DT-005093,RUN-01619,2025-07-29 22:06:00,2025-07-29 22:17:00,11,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005094,RUN-01619,2025-07-29 22:20:00,2025-07-29 22:37:00,17,D06,Powder material shortage,Material,Unplanned
+DT-005095,RUN-01619,2025-07-29 23:59:00,2025-07-30 00:16:00,17,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005096,RUN-01619,2025-07-30 00:28:00,2025-07-30 00:38:00,10,D03,Auger filler jam,Equipment,Unplanned
+DT-005097,RUN-01619,2025-07-30 02:46:00,2025-07-30 03:12:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005098,RUN-01619,2025-07-30 04:11:00,2025-07-30 04:43:00,32,D06,Powder material shortage,Material,Unplanned
+DT-005107,RUN-01622,2025-07-30 06:09:00,2025-07-30 06:20:00,11,D07,Weight check / adjustment,Quality,Unplanned
+DT-005108,RUN-01622,2025-07-30 06:26:00,2025-07-30 06:42:00,16,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005109,RUN-01622,2025-07-30 07:24:00,2025-07-30 07:46:00,22,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005110,RUN-01622,2025-07-30 08:54:00,2025-07-30 09:03:00,9,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005111,RUN-01622,2025-07-30 09:22:00,2025-07-30 09:27:00,5,D05,Film roll replacement,Setup,Planned
+DT-005118,RUN-01625,2025-07-30 14:20:00,2025-07-30 14:43:00,23,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005119,RUN-01625,2025-07-30 15:02:00,2025-07-30 15:19:00,17,D03,Auger filler jam,Equipment,Unplanned
+DT-005120,RUN-01625,2025-07-30 16:40:00,2025-07-30 16:55:00,15,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005124,RUN-01628,2025-07-30 22:51:00,2025-07-30 23:03:00,12,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005125,RUN-01628,2025-07-31 02:38:00,2025-07-31 02:46:00,8,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005126,RUN-01628,2025-07-31 03:08:00,2025-07-31 03:14:00,6,D05,Film roll replacement,Setup,Planned
+DT-005127,RUN-01628,2025-07-31 04:24:00,2025-07-31 04:36:00,12,D05,Film roll replacement,Setup,Planned
+DT-005134,RUN-01631,2025-07-31 10:31:00,2025-07-31 10:46:00,15,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005135,RUN-01631,2025-07-31 11:57:00,2025-07-31 12:23:00,26,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005136,RUN-01631,2025-07-31 13:32:00,2025-07-31 13:44:00,12,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005143,RUN-01634,2025-07-31 17:32:00,2025-07-31 17:42:00,10,D05,Film roll replacement,Setup,Planned
+DT-005144,RUN-01634,2025-07-31 20:59:00,2025-07-31 21:09:00,10,D05,Film roll replacement,Setup,Planned
+DT-005148,RUN-01637,2025-07-31 22:00:00,2025-07-31 22:18:00,18,D04,Product changeover,Setup,Planned
+DT-005149,RUN-01637,2025-07-31 23:45:00,2025-07-31 23:52:00,7,D05,Film roll replacement,Setup,Planned
+DT-005150,RUN-01637,2025-08-01 03:12:00,2025-08-01 03:21:00,9,D05,Film roll replacement,Setup,Planned
+DT-005151,RUN-01637,2025-08-01 03:54:00,2025-08-01 04:03:00,9,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005152,RUN-01637,2025-08-01 04:52:00,2025-08-01 05:16:00,24,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005159,RUN-01640,2025-08-01 06:07:00,2025-08-01 06:15:00,8,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005160,RUN-01640,2025-08-01 06:15:00,2025-08-01 06:35:00,20,D06,Powder material shortage,Material,Unplanned
+DT-005161,RUN-01640,2025-08-01 13:19:00,2025-08-01 13:25:00,6,D05,Film roll replacement,Setup,Planned
+DT-005169,RUN-01643,2025-08-01 14:26:00,2025-08-01 14:32:00,6,D05,Film roll replacement,Setup,Planned
+DT-005170,RUN-01643,2025-08-01 21:22:00,2025-08-01 21:40:00,18,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005176,RUN-01646,2025-08-02 00:54:00,2025-08-02 01:19:00,25,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005177,RUN-01646,2025-08-02 01:40:00,2025-08-02 01:51:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005178,RUN-01646,2025-08-02 02:48:00,2025-08-02 02:59:00,11,D05,Film roll replacement,Setup,Planned
+DT-005179,RUN-01646,2025-08-02 03:27:00,2025-08-02 03:35:00,8,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005180,RUN-01646,2025-08-02 05:21:00,2025-08-02 05:37:00,16,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005189,RUN-01649,2025-08-02 06:04:00,2025-08-02 06:14:00,10,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005190,RUN-01649,2025-08-02 06:16:00,2025-08-02 06:36:00,20,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005191,RUN-01649,2025-08-02 06:59:00,2025-08-02 07:04:00,5,D05,Film roll replacement,Setup,Planned
+DT-005201,RUN-01652,2025-08-02 18:40:00,2025-08-02 19:18:00,38,D09,Compressed air interruption,Utility,Unplanned
+DT-005202,RUN-01652,2025-08-02 21:38:00,2025-08-02 21:50:00,12,D06,Powder material shortage,Material,Unplanned
+DT-005210,RUN-01655,2025-08-02 22:00:00,2025-08-02 22:42:00,42,D04,Product changeover,Setup,Planned
+DT-005211,RUN-01655,2025-08-03 02:54:00,2025-08-03 03:32:00,38,D09,Compressed air interruption,Utility,Unplanned
+DT-005212,RUN-01655,2025-08-03 04:02:00,2025-08-03 04:10:00,8,D03,Auger filler jam,Equipment,Unplanned
+DT-005213,RUN-01655,2025-08-03 04:29:00,2025-08-03 05:22:00,53,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005217,RUN-01658,2025-08-04 06:00:00,2025-08-04 06:31:00,31,D04,Product changeover,Setup,Planned
+DT-005218,RUN-01658,2025-08-04 08:03:00,2025-08-04 08:29:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005219,RUN-01658,2025-08-04 12:14:00,2025-08-04 12:39:00,25,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005227,RUN-01661,2025-08-04 15:53:00,2025-08-04 16:18:00,25,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005228,RUN-01661,2025-08-04 20:08:00,2025-08-04 20:30:00,22,D03,Auger filler jam,Equipment,Unplanned
+DT-005229,RUN-01661,2025-08-04 20:46:00,2025-08-04 20:55:00,9,D03,Auger filler jam,Equipment,Unplanned
+DT-005230,RUN-01661,2025-08-04 21:07:00,2025-08-04 21:19:00,12,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005231,RUN-01661,2025-08-04 21:20:00,2025-08-04 21:43:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005238,RUN-01664,2025-08-05 04:00:00,2025-08-05 04:07:00,7,D07,Weight check / adjustment,Quality,Unplanned
+DT-005244,RUN-01667,2025-08-05 06:02:00,2025-08-05 06:34:00,32,D06,Powder material shortage,Material,Unplanned
+DT-005245,RUN-01667,2025-08-05 08:04:00,2025-08-05 08:20:00,16,D07,Weight check / adjustment,Quality,Unplanned
+DT-005246,RUN-01667,2025-08-05 09:19:00,2025-08-05 09:34:00,15,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005247,RUN-01667,2025-08-05 12:18:00,2025-08-05 12:24:00,6,D07,Weight check / adjustment,Quality,Unplanned
+DT-005248,RUN-01667,2025-08-05 12:52:00,2025-08-05 13:03:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005249,RUN-01667,2025-08-05 13:27:00,2025-08-05 13:48:00,21,D06,Powder material shortage,Material,Unplanned
+DT-005254,RUN-01670,2025-08-05 14:00:00,2025-08-05 14:24:00,24,D04,Product changeover,Setup,Planned
+DT-005255,RUN-01670,2025-08-05 19:41:00,2025-08-05 19:52:00,11,D07,Weight check / adjustment,Quality,Unplanned
+DT-005260,RUN-01673,2025-08-05 22:36:00,2025-08-05 23:04:00,28,D06,Powder material shortage,Material,Unplanned
+DT-005261,RUN-01673,2025-08-06 00:01:00,2025-08-06 00:30:00,29,D06,Powder material shortage,Material,Unplanned
+DT-005273,RUN-01676,2025-08-06 07:02:00,2025-08-06 07:31:00,29,D03,Auger filler jam,Equipment,Unplanned
+DT-005274,RUN-01676,2025-08-06 07:59:00,2025-08-06 08:14:00,15,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005275,RUN-01676,2025-08-06 13:34:00,2025-08-06 13:44:00,10,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005282,RUN-01679,2025-08-06 14:24:00,2025-08-06 14:35:00,11,D07,Weight check / adjustment,Quality,Unplanned
+DT-005283,RUN-01679,2025-08-06 15:52:00,2025-08-06 15:57:00,5,D05,Film roll replacement,Setup,Planned
+DT-005284,RUN-01679,2025-08-06 16:51:00,2025-08-06 17:08:00,17,D07,Weight check / adjustment,Quality,Unplanned
+DT-005294,RUN-01682,2025-08-06 22:00:00,2025-08-06 22:33:00,33,D04,Product changeover,Setup,Planned
+DT-005295,RUN-01682,2025-08-07 02:58:00,2025-08-07 03:07:00,9,D07,Weight check / adjustment,Quality,Unplanned
+DT-005296,RUN-01682,2025-08-07 04:29:00,2025-08-07 04:51:00,22,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005297,RUN-01682,2025-08-07 05:05:00,2025-08-07 05:16:00,11,D05,Film roll replacement,Setup,Planned
+DT-005298,RUN-01682,2025-08-07 05:16:00,2025-08-07 05:38:00,22,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005308,RUN-01685,2025-08-07 07:00:00,2025-08-07 07:17:00,17,D07,Weight check / adjustment,Quality,Unplanned
+DT-005309,RUN-01685,2025-08-07 07:18:00,2025-08-07 07:39:00,21,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005310,RUN-01685,2025-08-07 10:31:00,2025-08-07 10:43:00,12,D07,Weight check / adjustment,Quality,Unplanned
+DT-005319,RUN-01688,2025-08-07 14:00:00,2025-08-07 14:36:00,36,D04,Product changeover,Setup,Planned
+DT-005326,RUN-01691,2025-08-07 22:41:00,2025-08-07 23:07:00,26,D03,Auger filler jam,Equipment,Unplanned
+DT-005327,RUN-01691,2025-08-08 00:49:00,2025-08-08 01:05:00,16,D06,Powder material shortage,Material,Unplanned
+DT-005328,RUN-01691,2025-08-08 02:37:00,2025-08-08 02:53:00,16,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005329,RUN-01691,2025-08-08 05:07:00,2025-08-08 05:17:00,10,D03,Auger filler jam,Equipment,Unplanned
+DT-005339,RUN-01694,2025-08-08 06:25:00,2025-08-08 06:51:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005340,RUN-01694,2025-08-08 07:31:00,2025-08-08 07:44:00,13,D03,Auger filler jam,Equipment,Unplanned
+DT-005341,RUN-01694,2025-08-08 08:22:00,2025-08-08 08:38:00,16,D06,Powder material shortage,Material,Unplanned
+DT-005342,RUN-01694,2025-08-08 12:18:00,2025-08-08 12:37:00,19,D09,Compressed air interruption,Utility,Unplanned
+DT-005353,RUN-01697,2025-08-08 14:36:00,2025-08-08 14:58:00,22,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005354,RUN-01697,2025-08-08 19:17:00,2025-08-08 19:46:00,29,D06,Powder material shortage,Material,Unplanned
+DT-005355,RUN-01697,2025-08-08 21:07:00,2025-08-08 21:32:00,25,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005362,RUN-01700,2025-08-08 22:49:00,2025-08-08 22:59:00,10,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005363,RUN-01700,2025-08-09 03:25:00,2025-08-09 03:38:00,13,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005364,RUN-01700,2025-08-09 04:47:00,2025-08-09 05:00:00,13,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005365,RUN-01700,2025-08-09 05:00:00,2025-08-09 05:26:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005375,RUN-01703,2025-08-09 06:00:00,2025-08-09 06:16:00,16,D04,Product changeover,Setup,Planned
+DT-005376,RUN-01703,2025-08-09 11:02:00,2025-08-09 11:10:00,8,D05,Film roll replacement,Setup,Planned
+DT-005377,RUN-01703,2025-08-09 11:38:00,2025-08-09 11:50:00,12,D05,Film roll replacement,Setup,Planned
+DT-005384,RUN-01706,2025-08-09 17:00:00,2025-08-09 17:25:00,25,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005393,RUN-01709,2025-08-09 22:15:00,2025-08-09 22:24:00,9,D05,Film roll replacement,Setup,Planned
+DT-005394,RUN-01709,2025-08-10 04:36:00,2025-08-10 04:56:00,20,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005401,RUN-01712,2025-08-11 11:24:00,2025-08-11 11:46:00,22,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005406,RUN-01715,2025-08-11 15:28:00,2025-08-11 15:42:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005407,RUN-01715,2025-08-11 19:33:00,2025-08-11 20:02:00,29,D03,Auger filler jam,Equipment,Unplanned
+DT-005408,RUN-01715,2025-08-11 21:17:00,2025-08-11 21:36:00,19,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005417,RUN-01718,2025-08-11 22:16:00,2025-08-11 22:38:00,22,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005418,RUN-01718,2025-08-11 22:38:00,2025-08-11 22:47:00,9,D06,Powder material shortage,Material,Unplanned
+DT-005419,RUN-01718,2025-08-12 04:38:00,2025-08-12 04:51:00,13,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005423,RUN-01721,2025-08-12 08:10:00,2025-08-12 08:15:00,5,D07,Weight check / adjustment,Quality,Unplanned
+DT-005424,RUN-01721,2025-08-12 11:20:00,2025-08-12 11:35:00,15,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005425,RUN-01721,2025-08-12 13:13:00,2025-08-12 13:27:00,14,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005432,RUN-01724,2025-08-12 14:45:00,2025-08-12 15:12:00,27,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005433,RUN-01724,2025-08-12 16:26:00,2025-08-12 16:41:00,15,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005434,RUN-01724,2025-08-12 17:22:00,2025-08-12 17:31:00,9,D05,Film roll replacement,Setup,Planned
+DT-005446,RUN-01727,2025-08-12 22:00:00,2025-08-12 22:33:00,33,D04,Product changeover,Setup,Planned
+DT-005447,RUN-01727,2025-08-13 01:41:00,2025-08-13 01:51:00,10,D06,Powder material shortage,Material,Unplanned
+DT-005448,RUN-01727,2025-08-13 03:37:00,2025-08-13 04:01:00,24,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005449,RUN-01727,2025-08-13 05:03:00,2025-08-13 05:14:00,11,D05,Film roll replacement,Setup,Planned
+DT-005456,RUN-01730,2025-08-13 06:00:00,2025-08-13 06:22:00,22,D04,Product changeover,Setup,Planned
+DT-005457,RUN-01730,2025-08-13 06:30:00,2025-08-13 06:43:00,13,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005458,RUN-01730,2025-08-13 06:45:00,2025-08-13 07:05:00,20,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005459,RUN-01730,2025-08-13 07:27:00,2025-08-13 07:39:00,12,D06,Powder material shortage,Material,Unplanned
+DT-005460,RUN-01730,2025-08-13 08:44:00,2025-08-13 09:21:00,37,D09,Compressed air interruption,Utility,Unplanned
+DT-005461,RUN-01730,2025-08-13 10:45:00,2025-08-13 11:07:00,22,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005468,RUN-01733,2025-08-13 16:15:00,2025-08-13 16:31:00,16,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005469,RUN-01733,2025-08-13 17:06:00,2025-08-13 17:22:00,16,D07,Weight check / adjustment,Quality,Unplanned
+DT-005470,RUN-01733,2025-08-13 17:31:00,2025-08-13 17:50:00,19,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005471,RUN-01733,2025-08-13 20:56:00,2025-08-13 21:02:00,6,D05,Film roll replacement,Setup,Planned
+DT-005477,RUN-01736,2025-08-13 22:00:00,2025-08-13 22:21:00,21,D04,Product changeover,Setup,Planned
+DT-005478,RUN-01736,2025-08-14 01:32:00,2025-08-14 01:48:00,16,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005479,RUN-01736,2025-08-14 03:00:00,2025-08-14 03:13:00,13,D03,Auger filler jam,Equipment,Unplanned
+DT-005480,RUN-01736,2025-08-14 04:06:00,2025-08-14 04:26:00,20,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005481,RUN-01736,2025-08-14 05:11:00,2025-08-14 05:22:00,11,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005482,RUN-01736,2025-08-14 05:35:00,2025-08-14 05:43:00,8,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005489,RUN-01739,2025-08-14 06:00:00,2025-08-14 06:15:00,15,D04,Product changeover,Setup,Planned
+DT-005490,RUN-01739,2025-08-14 07:25:00,2025-08-14 07:35:00,10,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005497,RUN-01742,2025-08-14 14:00:00,2025-08-14 14:19:00,19,D04,Product changeover,Setup,Planned
+DT-005498,RUN-01742,2025-08-14 18:50:00,2025-08-14 19:06:00,16,D09,Compressed air interruption,Utility,Unplanned
+DT-005499,RUN-01742,2025-08-14 19:25:00,2025-08-14 19:51:00,26,D06,Powder material shortage,Material,Unplanned
+DT-005500,RUN-01742,2025-08-14 19:55:00,2025-08-14 20:18:00,23,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005501,RUN-01742,2025-08-14 20:54:00,2025-08-14 20:59:00,5,D05,Film roll replacement,Setup,Planned
+DT-005508,RUN-01745,2025-08-14 22:00:00,2025-08-14 22:22:00,22,D04,Product changeover,Setup,Planned
+DT-005519,RUN-01748,2025-08-15 06:01:00,2025-08-15 06:20:00,19,D03,Auger filler jam,Equipment,Unplanned
+DT-005520,RUN-01748,2025-08-15 07:14:00,2025-08-15 07:21:00,7,D05,Film roll replacement,Setup,Planned
+DT-005525,RUN-01751,2025-08-15 14:08:00,2025-08-15 14:23:00,15,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005526,RUN-01751,2025-08-15 19:05:00,2025-08-15 19:34:00,29,D03,Auger filler jam,Equipment,Unplanned
+DT-005527,RUN-01751,2025-08-15 19:56:00,2025-08-15 20:17:00,21,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005528,RUN-01751,2025-08-15 20:24:00,2025-08-15 20:50:00,26,D03,Auger filler jam,Equipment,Unplanned
+DT-005529,RUN-01751,2025-08-15 21:07:00,2025-08-15 21:26:00,19,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005530,RUN-01751,2025-08-15 21:29:00,2025-08-15 21:57:00,28,D03,Auger filler jam,Equipment,Unplanned
+DT-005534,RUN-01754,2025-08-15 22:00:00,2025-08-15 22:21:00,21,D04,Product changeover,Setup,Planned
+DT-005535,RUN-01754,2025-08-15 23:01:00,2025-08-15 23:16:00,15,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005536,RUN-01754,2025-08-16 01:10:00,2025-08-16 01:19:00,9,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005537,RUN-01754,2025-08-16 01:51:00,2025-08-16 01:56:00,5,D05,Film roll replacement,Setup,Planned
+DT-005538,RUN-01754,2025-08-16 02:31:00,2025-08-16 02:42:00,11,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005546,RUN-01757,2025-08-16 06:00:00,2025-08-16 06:27:00,27,D04,Product changeover,Setup,Planned
+DT-005555,RUN-01760,2025-08-16 14:00:00,2025-08-16 14:18:00,18,D04,Product changeover,Setup,Planned
+DT-005556,RUN-01760,2025-08-16 14:18:00,2025-08-16 14:30:00,12,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005557,RUN-01760,2025-08-16 15:21:00,2025-08-16 15:48:00,27,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005558,RUN-01760,2025-08-16 19:20:00,2025-08-16 19:32:00,12,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005559,RUN-01760,2025-08-16 19:52:00,2025-08-16 20:20:00,28,D06,Powder material shortage,Material,Unplanned
+DT-005560,RUN-01760,2025-08-16 20:56:00,2025-08-16 21:04:00,8,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005566,RUN-01763,2025-08-16 22:42:00,2025-08-16 23:02:00,20,D03,Auger filler jam,Equipment,Unplanned
+DT-005567,RUN-01763,2025-08-17 03:16:00,2025-08-17 03:33:00,17,D07,Weight check / adjustment,Quality,Unplanned
+DT-005574,RUN-01766,2025-08-18 09:34:00,2025-08-18 09:46:00,12,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005575,RUN-01766,2025-08-18 10:36:00,2025-08-18 10:45:00,9,D06,Powder material shortage,Material,Unplanned
+DT-005576,RUN-01766,2025-08-18 11:22:00,2025-08-18 11:40:00,18,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005582,RUN-01769,2025-08-18 15:39:00,2025-08-18 15:50:00,11,D03,Auger filler jam,Equipment,Unplanned
+DT-005583,RUN-01769,2025-08-18 16:46:00,2025-08-18 16:58:00,12,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005584,RUN-01769,2025-08-18 17:09:00,2025-08-18 17:18:00,9,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005585,RUN-01769,2025-08-18 21:15:00,2025-08-18 21:28:00,13,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005592,RUN-01772,2025-08-19 03:09:00,2025-08-19 03:26:00,17,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005593,RUN-01772,2025-08-19 03:36:00,2025-08-19 03:50:00,14,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005594,RUN-01772,2025-08-19 03:54:00,2025-08-19 04:00:00,6,D05,Film roll replacement,Setup,Planned
+DT-005595,RUN-01772,2025-08-19 04:09:00,2025-08-19 04:25:00,16,D07,Weight check / adjustment,Quality,Unplanned
+DT-005596,RUN-01772,2025-08-19 04:27:00,2025-08-19 04:36:00,9,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005597,RUN-01772,2025-08-19 04:43:00,2025-08-19 05:01:00,18,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005598,RUN-01772,2025-08-19 05:03:00,2025-08-19 05:17:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005603,RUN-01775,2025-08-19 09:11:00,2025-08-19 09:22:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005604,RUN-01775,2025-08-19 11:18:00,2025-08-19 11:36:00,18,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005605,RUN-01775,2025-08-19 12:45:00,2025-08-19 12:57:00,12,D03,Auger filler jam,Equipment,Unplanned
+DT-005606,RUN-01775,2025-08-19 13:42:00,2025-08-19 13:55:00,13,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005614,RUN-01778,2025-08-19 14:00:00,2025-08-19 14:20:00,20,D04,Product changeover,Setup,Planned
+DT-005615,RUN-01778,2025-08-19 16:45:00,2025-08-19 16:56:00,11,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005616,RUN-01778,2025-08-19 17:16:00,2025-08-19 17:35:00,19,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005617,RUN-01778,2025-08-19 20:33:00,2025-08-19 20:51:00,18,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005626,RUN-01781,2025-08-19 23:55:00,2025-08-20 00:19:00,24,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005636,RUN-01784,2025-08-20 06:38:00,2025-08-20 07:00:00,22,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005637,RUN-01784,2025-08-20 11:23:00,2025-08-20 11:39:00,16,D03,Auger filler jam,Equipment,Unplanned
+DT-005638,RUN-01784,2025-08-20 12:45:00,2025-08-20 13:11:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005645,RUN-01787,2025-08-20 15:09:00,2025-08-20 15:18:00,9,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005646,RUN-01787,2025-08-20 16:15:00,2025-08-20 16:22:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005647,RUN-01787,2025-08-20 17:22:00,2025-08-20 17:40:00,18,D07,Weight check / adjustment,Quality,Unplanned
+DT-005648,RUN-01787,2025-08-20 17:42:00,2025-08-20 18:00:00,18,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005649,RUN-01787,2025-08-20 19:17:00,2025-08-20 19:43:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005657,RUN-01790,2025-08-20 22:00:00,2025-08-20 22:30:00,30,D04,Product changeover,Setup,Planned
+DT-005658,RUN-01790,2025-08-20 23:52:00,2025-08-21 00:01:00,9,D07,Weight check / adjustment,Quality,Unplanned
+DT-005662,RUN-01793,2025-08-21 13:32:00,2025-08-21 13:47:00,15,D03,Auger filler jam,Equipment,Unplanned
+DT-005668,RUN-01796,2025-08-21 18:36:00,2025-08-21 18:54:00,18,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005669,RUN-01796,2025-08-21 19:04:00,2025-08-21 19:38:00,34,D06,Powder material shortage,Material,Unplanned
+DT-005677,RUN-01799,2025-08-21 23:41:00,2025-08-22 00:03:00,22,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005678,RUN-01799,2025-08-22 01:04:00,2025-08-22 01:18:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005687,RUN-01802,2025-08-22 12:13:00,2025-08-22 12:32:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005700,RUN-01808,2025-08-22 22:00:00,2025-08-22 22:18:00,18,D04,Product changeover,Setup,Planned
+DT-005701,RUN-01808,2025-08-22 22:32:00,2025-08-22 22:43:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005702,RUN-01808,2025-08-22 23:04:00,2025-08-22 23:14:00,10,D03,Auger filler jam,Equipment,Unplanned
+DT-005703,RUN-01808,2025-08-23 00:02:00,2025-08-23 00:27:00,25,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005704,RUN-01808,2025-08-23 01:15:00,2025-08-23 01:40:00,25,D11,Downstream carton packing blockage,Flow,Unplanned
+DT-005712,RUN-01811,2025-08-23 06:26:00,2025-08-23 06:40:00,14,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005713,RUN-01811,2025-08-23 11:52:00,2025-08-23 11:59:00,7,D05,Film roll replacement,Setup,Planned
+DT-005714,RUN-01811,2025-08-23 12:09:00,2025-08-23 12:28:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005715,RUN-01811,2025-08-23 13:32:00,2025-08-23 13:50:00,18,D11,Downstream carton packing blockage,Flow,Unplanned
+DT-005720,RUN-01814,2025-08-23 19:51:00,2025-08-23 20:14:00,23,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005726,RUN-01817,2025-08-24 00:28:00,2025-08-24 00:39:00,11,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005727,RUN-01817,2025-08-24 02:33:00,2025-08-24 02:49:00,16,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005728,RUN-01817,2025-08-24 02:49:00,2025-08-24 03:14:00,25,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005729,RUN-01817,2025-08-24 03:41:00,2025-08-24 03:52:00,11,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005738,RUN-01820,2025-08-25 08:38:00,2025-08-25 09:10:00,32,D06,Powder material shortage,Material,Unplanned
+DT-005739,RUN-01820,2025-08-25 09:29:00,2025-08-25 09:38:00,9,D05,Film roll replacement,Setup,Planned
+DT-005740,RUN-01820,2025-08-25 10:39:00,2025-08-25 11:05:00,26,D09,Compressed air interruption,Utility,Unplanned
+DT-005741,RUN-01820,2025-08-25 11:05:00,2025-08-25 11:28:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005742,RUN-01820,2025-08-25 12:58:00,2025-08-25 13:06:00,8,D03,Auger filler jam,Equipment,Unplanned
+DT-005743,RUN-01820,2025-08-25 13:07:00,2025-08-25 13:16:00,9,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005753,RUN-01823,2025-08-25 14:00:00,2025-08-25 14:18:00,18,D04,Product changeover,Setup,Planned
+DT-005754,RUN-01823,2025-08-25 14:23:00,2025-08-25 14:31:00,8,D05,Film roll replacement,Setup,Planned
+DT-005755,RUN-01823,2025-08-25 19:31:00,2025-08-25 19:50:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005762,RUN-01826,2025-08-26 03:51:00,2025-08-26 04:14:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005768,RUN-01829,2025-08-26 06:36:00,2025-08-26 06:55:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005769,RUN-01829,2025-08-26 07:54:00,2025-08-26 08:04:00,10,D05,Film roll replacement,Setup,Planned
+DT-005770,RUN-01829,2025-08-26 08:47:00,2025-08-26 09:14:00,27,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005771,RUN-01829,2025-08-26 09:53:00,2025-08-26 10:00:00,7,D07,Weight check / adjustment,Quality,Unplanned
+DT-005772,RUN-01829,2025-08-26 13:50:00,2025-08-26 13:57:00,7,D07,Weight check / adjustment,Quality,Unplanned
+DT-005777,RUN-01832,2025-08-26 14:10:00,2025-08-26 14:22:00,12,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005778,RUN-01832,2025-08-26 18:58:00,2025-08-26 19:21:00,23,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005779,RUN-01832,2025-08-26 20:12:00,2025-08-26 20:43:00,31,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005780,RUN-01832,2025-08-26 21:23:00,2025-08-26 21:48:00,25,D03,Auger filler jam,Equipment,Unplanned
+DT-005786,RUN-01835,2025-08-26 22:17:00,2025-08-26 22:41:00,24,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005787,RUN-01835,2025-08-26 22:55:00,2025-08-26 23:21:00,26,D06,Powder material shortage,Material,Unplanned
+DT-005788,RUN-01835,2025-08-27 00:37:00,2025-08-27 00:50:00,13,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005789,RUN-01835,2025-08-27 02:52:00,2025-08-27 03:03:00,11,D03,Auger filler jam,Equipment,Unplanned
+DT-005790,RUN-01835,2025-08-27 05:12:00,2025-08-27 05:42:00,30,D06,Powder material shortage,Material,Unplanned
+DT-005795,RUN-01838,2025-08-27 09:07:00,2025-08-27 09:17:00,10,D05,Film roll replacement,Setup,Planned
+DT-005808,RUN-01841,2025-08-27 14:00:00,2025-08-27 14:28:00,28,D04,Product changeover,Setup,Planned
+DT-005809,RUN-01841,2025-08-27 14:46:00,2025-08-27 14:58:00,12,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005810,RUN-01841,2025-08-27 15:05:00,2025-08-27 15:16:00,11,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005811,RUN-01841,2025-08-27 20:29:00,2025-08-27 20:45:00,16,D03,Auger filler jam,Equipment,Unplanned
+DT-005816,RUN-01844,2025-08-28 00:25:00,2025-08-28 00:45:00,20,D09,Compressed air interruption,Utility,Unplanned
+DT-005817,RUN-01844,2025-08-28 02:36:00,2025-08-28 02:48:00,12,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005818,RUN-01844,2025-08-28 04:36:00,2025-08-28 04:51:00,15,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005819,RUN-01844,2025-08-28 05:05:00,2025-08-28 05:18:00,13,D03,Auger filler jam,Equipment,Unplanned
+DT-005820,RUN-01844,2025-08-28 05:31:00,2025-08-28 05:43:00,12,D11,Downstream carton packing blockage,Flow,Unplanned
+DT-005825,RUN-01847,2025-08-28 13:17:00,2025-08-28 13:40:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005835,RUN-01850,2025-08-28 14:00:00,2025-08-28 14:33:00,33,D04,Product changeover,Setup,Planned
+DT-005836,RUN-01850,2025-08-28 14:34:00,2025-08-28 14:40:00,6,D05,Film roll replacement,Setup,Planned
+DT-005837,RUN-01850,2025-08-28 14:40:00,2025-08-28 14:50:00,10,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005838,RUN-01850,2025-08-28 14:53:00,2025-08-28 15:00:00,7,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005839,RUN-01850,2025-08-28 15:05:00,2025-08-28 15:28:00,23,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005840,RUN-01850,2025-08-28 17:23:00,2025-08-28 17:34:00,11,D09,Compressed air interruption,Utility,Unplanned
+DT-005847,RUN-01853,2025-08-28 22:00:00,2025-08-28 22:18:00,18,D04,Product changeover,Setup,Planned
+DT-005856,RUN-01856,2025-08-29 10:43:00,2025-08-29 11:07:00,24,D06,Powder material shortage,Material,Unplanned
+DT-005857,RUN-01856,2025-08-29 11:35:00,2025-08-29 11:58:00,23,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005863,RUN-01859,2025-08-29 14:58:00,2025-08-29 15:28:00,30,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005864,RUN-01859,2025-08-29 18:50:00,2025-08-29 19:09:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005870,RUN-01862,2025-08-29 22:11:00,2025-08-29 22:20:00,9,D05,Film roll replacement,Setup,Planned
+DT-005871,RUN-01862,2025-08-30 03:32:00,2025-08-30 03:48:00,16,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005872,RUN-01862,2025-08-30 05:34:00,2025-08-30 05:48:00,14,D03,Auger filler jam,Equipment,Unplanned
+DT-005874,RUN-01865,2025-08-30 06:00:00,2025-08-30 06:37:00,37,D04,Product changeover,Setup,Planned
+DT-005875,RUN-01865,2025-08-30 13:21:00,2025-08-30 13:30:00,9,D05,Film roll replacement,Setup,Planned
+DT-005876,RUN-01865,2025-08-30 13:48:00,2025-08-30 13:53:00,5,D05,Film roll replacement,Setup,Planned
+DT-005892,RUN-01871,2025-08-31 02:33:00,2025-08-31 02:45:00,12,D05,Film roll replacement,Setup,Planned
+DT-005893,RUN-01871,2025-08-31 02:47:00,2025-08-31 02:57:00,10,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005896,RUN-01874,2025-09-01 06:11:00,2025-09-01 06:37:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005897,RUN-01874,2025-09-01 06:59:00,2025-09-01 07:14:00,15,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005898,RUN-01874,2025-09-01 07:53:00,2025-09-01 08:28:00,35,D06,Powder material shortage,Material,Unplanned
+DT-005899,RUN-01874,2025-09-01 11:33:00,2025-09-01 11:43:00,10,D05,Film roll replacement,Setup,Planned
+DT-005906,RUN-01877,2025-09-01 19:11:00,2025-09-01 19:23:00,12,D05,Film roll replacement,Setup,Planned
+DT-005907,RUN-01877,2025-09-01 20:04:00,2025-09-01 20:11:00,7,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005908,RUN-01877,2025-09-01 21:12:00,2025-09-01 21:31:00,19,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005909,RUN-01877,2025-09-01 21:35:00,2025-09-01 21:49:00,14,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005915,RUN-01880,2025-09-01 23:26:00,2025-09-01 23:52:00,26,D03,Auger filler jam,Equipment,Unplanned
+DT-005916,RUN-01880,2025-09-02 05:16:00,2025-09-02 05:46:00,30,D06,Powder material shortage,Material,Unplanned
+DT-005924,RUN-01883,2025-09-02 11:52:00,2025-09-02 12:04:00,12,D05,Film roll replacement,Setup,Planned
+DT-005925,RUN-01883,2025-09-02 12:29:00,2025-09-02 12:52:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005926,RUN-01883,2025-09-02 13:22:00,2025-09-02 13:36:00,14,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005927,RUN-01883,2025-09-02 13:38:00,2025-09-02 13:59:00,21,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005937,RUN-01886,2025-09-02 19:15:00,2025-09-02 19:34:00,19,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005938,RUN-01886,2025-09-02 19:44:00,2025-09-02 20:04:00,20,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005939,RUN-01886,2025-09-02 20:04:00,2025-09-02 20:29:00,25,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005949,RUN-01889,2025-09-02 22:26:00,2025-09-02 22:45:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005950,RUN-01889,2025-09-02 23:41:00,2025-09-02 23:55:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005951,RUN-01889,2025-09-03 03:08:00,2025-09-03 03:31:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005952,RUN-01889,2025-09-03 04:51:00,2025-09-03 05:01:00,10,D05,Film roll replacement,Setup,Planned
+DT-005960,RUN-01892,2025-09-03 06:00:00,2025-09-03 06:17:00,17,D04,Product changeover,Setup,Planned
+DT-005961,RUN-01892,2025-09-03 09:07:00,2025-09-03 09:31:00,24,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005962,RUN-01892,2025-09-03 09:49:00,2025-09-03 09:59:00,10,D07,Weight check / adjustment,Quality,Unplanned
+DT-005963,RUN-01892,2025-09-03 10:44:00,2025-09-03 11:05:00,21,D03,Auger filler jam,Equipment,Unplanned
+DT-005974,RUN-01895,2025-09-03 17:18:00,2025-09-03 17:35:00,17,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005975,RUN-01895,2025-09-03 18:59:00,2025-09-03 19:11:00,12,D05,Film roll replacement,Setup,Planned
+DT-005976,RUN-01895,2025-09-03 21:29:00,2025-09-03 21:41:00,12,D05,Film roll replacement,Setup,Planned
+DT-005981,RUN-01898,2025-09-04 02:48:00,2025-09-04 03:00:00,12,D05,Film roll replacement,Setup,Planned
+DT-005982,RUN-01898,2025-09-04 03:02:00,2025-09-04 03:29:00,27,D06,Powder material shortage,Material,Unplanned
+DT-005983,RUN-01898,2025-09-04 04:56:00,2025-09-04 05:18:00,22,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005984,RUN-01898,2025-09-04 05:34:00,2025-09-04 05:42:00,8,D07,Weight check / adjustment,Quality,Unplanned
+DT-005985,RUN-01898,2025-09-04 05:44:00,2025-09-04 06:00:00,16,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-005988,RUN-01901,2025-09-04 09:04:00,2025-09-04 09:15:00,11,D05,Film roll replacement,Setup,Planned
+DT-005989,RUN-01901,2025-09-04 09:31:00,2025-09-04 09:52:00,21,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-005990,RUN-01901,2025-09-04 10:36:00,2025-09-04 10:46:00,10,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005991,RUN-01901,2025-09-04 11:25:00,2025-09-04 11:47:00,22,D03,Auger filler jam,Equipment,Unplanned
+DT-005994,RUN-01904,2025-09-04 18:35:00,2025-09-04 18:54:00,19,D06,Powder material shortage,Material,Unplanned
+DT-005995,RUN-01904,2025-09-04 18:54:00,2025-09-04 19:16:00,22,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-005996,RUN-01904,2025-09-04 19:22:00,2025-09-04 19:33:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-005997,RUN-01904,2025-09-04 19:53:00,2025-09-04 20:19:00,26,D06,Powder material shortage,Material,Unplanned
+DT-005998,RUN-01904,2025-09-04 20:24:00,2025-09-04 20:45:00,21,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006006,RUN-01907,2025-09-04 23:54:00,2025-09-05 00:04:00,10,D05,Film roll replacement,Setup,Planned
+DT-006012,RUN-01910,2025-09-05 07:26:00,2025-09-05 07:48:00,22,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006013,RUN-01910,2025-09-05 08:23:00,2025-09-05 08:41:00,18,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006014,RUN-01910,2025-09-05 11:30:00,2025-09-05 11:38:00,8,D07,Weight check / adjustment,Quality,Unplanned
+DT-006015,RUN-01910,2025-09-05 12:16:00,2025-09-05 12:28:00,12,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006016,RUN-01910,2025-09-05 12:54:00,2025-09-05 13:10:00,16,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006021,RUN-01913,2025-09-05 16:02:00,2025-09-05 16:17:00,15,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006022,RUN-01913,2025-09-05 16:32:00,2025-09-05 16:45:00,13,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-006023,RUN-01913,2025-09-05 18:49:00,2025-09-05 19:08:00,19,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006024,RUN-01913,2025-09-05 19:27:00,2025-09-05 19:49:00,22,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006032,RUN-01916,2025-09-05 22:40:00,2025-09-05 23:00:00,20,D06,Powder material shortage,Material,Unplanned
+DT-006033,RUN-01916,2025-09-05 23:11:00,2025-09-05 23:37:00,26,D03,Auger filler jam,Equipment,Unplanned
+DT-006034,RUN-01916,2025-09-06 01:07:00,2025-09-06 01:12:00,5,D07,Weight check / adjustment,Quality,Unplanned
+DT-006035,RUN-01916,2025-09-06 01:45:00,2025-09-06 01:57:00,12,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-006036,RUN-01916,2025-09-06 04:05:00,2025-09-06 04:31:00,26,D03,Auger filler jam,Equipment,Unplanned
+DT-006044,RUN-01919,2025-09-06 11:41:00,2025-09-06 11:48:00,7,D07,Weight check / adjustment,Quality,Unplanned
+DT-006045,RUN-01919,2025-09-06 11:51:00,2025-09-06 11:56:00,5,D05,Film roll replacement,Setup,Planned
+DT-006046,RUN-01919,2025-09-06 13:00:00,2025-09-06 13:11:00,11,D07,Weight check / adjustment,Quality,Unplanned
+DT-006053,RUN-01922,2025-09-06 15:56:00,2025-09-06 16:12:00,16,D03,Auger filler jam,Equipment,Unplanned
+DT-006054,RUN-01922,2025-09-06 16:44:00,2025-09-06 16:58:00,14,D06,Powder material shortage,Material,Unplanned
+DT-006055,RUN-01922,2025-09-06 17:07:00,2025-09-06 17:24:00,17,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006056,RUN-01922,2025-09-06 17:29:00,2025-09-06 17:42:00,13,D03,Auger filler jam,Equipment,Unplanned
+DT-006057,RUN-01922,2025-09-06 19:01:00,2025-09-06 19:12:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006063,RUN-01925,2025-09-06 22:32:00,2025-09-06 22:49:00,17,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006064,RUN-01925,2025-09-07 03:57:00,2025-09-07 04:08:00,11,D05,Film roll replacement,Setup,Planned
+DT-006076,RUN-01928,2025-09-08 06:33:00,2025-09-08 06:43:00,10,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006077,RUN-01928,2025-09-08 11:16:00,2025-09-08 11:36:00,20,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006078,RUN-01928,2025-09-08 11:55:00,2025-09-08 12:06:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006079,RUN-01928,2025-09-08 13:16:00,2025-09-08 13:22:00,6,D07,Weight check / adjustment,Quality,Unplanned
+DT-006086,RUN-01931,2025-09-08 14:00:00,2025-09-08 14:20:00,20,D04,Product changeover,Setup,Planned
+DT-006087,RUN-01931,2025-09-08 14:24:00,2025-09-08 14:36:00,12,D05,Film roll replacement,Setup,Planned
+DT-006088,RUN-01931,2025-09-08 15:10:00,2025-09-08 15:21:00,11,D05,Film roll replacement,Setup,Planned
+DT-006089,RUN-01931,2025-09-08 20:05:00,2025-09-08 20:29:00,24,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006090,RUN-01931,2025-09-08 21:39:00,2025-09-08 21:59:00,20,D06,Powder material shortage,Material,Unplanned
+DT-006098,RUN-01934,2025-09-08 23:27:00,2025-09-08 23:32:00,5,D05,Film roll replacement,Setup,Planned
+DT-006099,RUN-01934,2025-09-08 23:48:00,2025-09-09 00:00:00,12,D05,Film roll replacement,Setup,Planned
+DT-006100,RUN-01934,2025-09-09 00:25:00,2025-09-09 00:34:00,9,D03,Auger filler jam,Equipment,Unplanned
+DT-006101,RUN-01934,2025-09-09 02:58:00,2025-09-09 03:07:00,9,D07,Weight check / adjustment,Quality,Unplanned
+DT-006102,RUN-01934,2025-09-09 03:55:00,2025-09-09 04:07:00,12,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-006103,RUN-01934,2025-09-09 05:17:00,2025-09-09 05:43:00,26,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-006104,RUN-01934,2025-09-09 05:48:00,2025-09-09 05:58:00,10,D03,Auger filler jam,Equipment,Unplanned
+DT-006108,RUN-01937,2025-09-09 07:57:00,2025-09-09 08:14:00,17,D03,Auger filler jam,Equipment,Unplanned
+DT-006109,RUN-01937,2025-09-09 13:20:00,2025-09-09 13:34:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006114,RUN-01940,2025-09-09 18:31:00,2025-09-09 18:54:00,23,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006115,RUN-01940,2025-09-09 18:57:00,2025-09-09 19:07:00,10,D05,Film roll replacement,Setup,Planned
+DT-006116,RUN-01940,2025-09-09 20:16:00,2025-09-09 20:40:00,24,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006128,RUN-01946,2025-09-10 06:00:00,2025-09-10 06:34:00,34,D04,Product changeover,Setup,Planned
+DT-006129,RUN-01946,2025-09-10 11:52:00,2025-09-10 11:58:00,6,D07,Weight check / adjustment,Quality,Unplanned
+DT-006130,RUN-01946,2025-09-10 13:09:00,2025-09-10 13:37:00,28,D03,Auger filler jam,Equipment,Unplanned
+DT-006131,RUN-01946,2025-09-10 13:40:00,2025-09-10 13:59:00,19,D06,Powder material shortage,Material,Unplanned
+DT-006140,RUN-01949,2025-09-10 14:00:00,2025-09-10 14:40:00,40,D04,Product changeover,Setup,Planned
+DT-006141,RUN-01949,2025-09-10 14:45:00,2025-09-10 15:08:00,23,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006142,RUN-01949,2025-09-10 15:59:00,2025-09-10 16:10:00,11,D06,Powder material shortage,Material,Unplanned
+DT-006143,RUN-01949,2025-09-10 17:01:00,2025-09-10 17:28:00,27,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-006144,RUN-01949,2025-09-10 20:25:00,2025-09-10 20:46:00,21,D06,Powder material shortage,Material,Unplanned
+DT-006145,RUN-01949,2025-09-10 21:40:00,2025-09-10 21:50:00,10,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006152,RUN-01952,2025-09-10 22:25:00,2025-09-10 22:36:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006153,RUN-01952,2025-09-10 22:44:00,2025-09-10 23:03:00,19,D03,Auger filler jam,Equipment,Unplanned
+DT-006154,RUN-01952,2025-09-10 23:06:00,2025-09-10 23:18:00,12,D05,Film roll replacement,Setup,Planned
+DT-006155,RUN-01952,2025-09-10 23:31:00,2025-09-10 23:50:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006157,RUN-01955,2025-09-11 06:00:00,2025-09-11 06:40:00,40,D04,Product changeover,Setup,Planned
+DT-006158,RUN-01955,2025-09-11 09:03:00,2025-09-11 09:16:00,13,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006168,RUN-01958,2025-09-11 14:32:00,2025-09-11 14:43:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006169,RUN-01958,2025-09-11 15:50:00,2025-09-11 15:55:00,5,D05,Film roll replacement,Setup,Planned
+DT-006170,RUN-01958,2025-09-11 15:57:00,2025-09-11 16:23:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006171,RUN-01958,2025-09-11 16:42:00,2025-09-11 17:05:00,23,D03,Auger filler jam,Equipment,Unplanned
+DT-006172,RUN-01958,2025-09-11 19:54:00,2025-09-11 20:05:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006173,RUN-01958,2025-09-11 20:40:00,2025-09-11 20:56:00,16,D07,Weight check / adjustment,Quality,Unplanned
+DT-006178,RUN-01961,2025-09-11 22:33:00,2025-09-11 22:49:00,16,D03,Auger filler jam,Equipment,Unplanned
+DT-006179,RUN-01961,2025-09-11 23:27:00,2025-09-11 23:38:00,11,D03,Auger filler jam,Equipment,Unplanned
+DT-006180,RUN-01961,2025-09-11 23:40:00,2025-09-11 23:49:00,9,D05,Film roll replacement,Setup,Planned
+DT-006181,RUN-01961,2025-09-12 05:33:00,2025-09-12 05:38:00,5,D05,Film roll replacement,Setup,Planned
+DT-006194,RUN-01964,2025-09-12 06:00:00,2025-09-12 06:31:00,31,D04,Product changeover,Setup,Planned
+DT-006195,RUN-01964,2025-09-12 06:46:00,2025-09-12 07:02:00,16,D03,Auger filler jam,Equipment,Unplanned
+DT-006196,RUN-01964,2025-09-12 07:50:00,2025-09-12 08:05:00,15,D07,Weight check / adjustment,Quality,Unplanned
+DT-006197,RUN-01964,2025-09-12 11:40:00,2025-09-12 11:53:00,13,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006206,RUN-01967,2025-09-12 14:38:00,2025-09-12 14:56:00,18,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006207,RUN-01967,2025-09-12 15:21:00,2025-09-12 15:28:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006208,RUN-01967,2025-09-12 15:40:00,2025-09-12 15:46:00,6,D07,Weight check / adjustment,Quality,Unplanned
+DT-006209,RUN-01967,2025-09-12 18:39:00,2025-09-12 18:56:00,17,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006216,RUN-01970,2025-09-12 23:21:00,2025-09-12 23:36:00,15,D11,Downstream carton packing blockage,Flow,Unplanned
+DT-006217,RUN-01970,2025-09-13 02:37:00,2025-09-13 02:50:00,13,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006218,RUN-01970,2025-09-13 04:37:00,2025-09-13 05:05:00,28,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-006224,RUN-01973,2025-09-13 06:10:00,2025-09-13 06:33:00,23,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-006225,RUN-01973,2025-09-13 06:50:00,2025-09-13 06:59:00,9,D03,Auger filler jam,Equipment,Unplanned
+DT-006232,RUN-01976,2025-09-13 14:13:00,2025-09-13 14:31:00,18,D07,Weight check / adjustment,Quality,Unplanned
+DT-006233,RUN-01976,2025-09-13 15:17:00,2025-09-13 15:28:00,11,D05,Film roll replacement,Setup,Planned
+DT-006234,RUN-01976,2025-09-13 18:47:00,2025-09-13 19:06:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006235,RUN-01976,2025-09-13 19:33:00,2025-09-13 19:58:00,25,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-006241,RUN-01979,2025-09-13 22:42:00,2025-09-13 23:08:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006242,RUN-01979,2025-09-14 05:32:00,2025-09-14 05:52:00,20,D06,Powder material shortage,Material,Unplanned
+DT-006246,RUN-01982,2025-09-15 12:04:00,2025-09-15 12:34:00,30,D09,Compressed air interruption,Utility,Unplanned
+DT-006254,RUN-01985,2025-09-15 21:08:00,2025-09-15 21:26:00,18,D03,Auger filler jam,Equipment,Unplanned
+DT-006263,RUN-01988,2025-09-16 00:59:00,2025-09-16 01:06:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006264,RUN-01988,2025-09-16 01:38:00,2025-09-16 01:48:00,10,D03,Auger filler jam,Equipment,Unplanned
+DT-006270,RUN-01991,2025-09-16 06:00:00,2025-09-16 06:17:00,17,D04,Product changeover,Setup,Planned
+DT-006278,RUN-01994,2025-09-16 14:14:00,2025-09-16 14:36:00,22,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006279,RUN-01994,2025-09-16 16:02:00,2025-09-16 16:08:00,6,D05,Film roll replacement,Setup,Planned
+DT-006280,RUN-01994,2025-09-16 17:24:00,2025-09-16 17:35:00,11,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006281,RUN-01994,2025-09-16 17:36:00,2025-09-16 17:50:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006282,RUN-01994,2025-09-16 18:55:00,2025-09-16 19:16:00,21,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006289,RUN-01997,2025-09-16 22:00:00,2025-09-16 22:16:00,16,D04,Product changeover,Setup,Planned
+DT-006290,RUN-01997,2025-09-16 22:30:00,2025-09-16 22:48:00,18,D07,Weight check / adjustment,Quality,Unplanned
+DT-006291,RUN-01997,2025-09-16 22:56:00,2025-09-16 23:26:00,30,D09,Compressed air interruption,Utility,Unplanned
+DT-006292,RUN-01997,2025-09-16 23:30:00,2025-09-16 23:47:00,17,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-006293,RUN-01997,2025-09-16 23:51:00,2025-09-16 23:58:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006294,RUN-01997,2025-09-17 01:38:00,2025-09-17 01:58:00,20,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-006295,RUN-01997,2025-09-17 04:41:00,2025-09-17 05:01:00,20,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006300,RUN-02000,2025-09-17 07:04:00,2025-09-17 07:10:00,6,D05,Film roll replacement,Setup,Planned
+DT-006301,RUN-02000,2025-09-17 13:04:00,2025-09-17 13:33:00,29,D06,Powder material shortage,Material,Unplanned
+DT-006306,RUN-02003,2025-09-17 19:52:00,2025-09-17 19:57:00,5,D05,Film roll replacement,Setup,Planned
+DT-006307,RUN-02003,2025-09-17 20:22:00,2025-09-17 20:29:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006308,RUN-02003,2025-09-17 21:09:00,2025-09-17 21:21:00,12,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006309,RUN-02003,2025-09-17 21:44:00,2025-09-17 21:53:00,9,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006318,RUN-02006,2025-09-17 22:00:00,2025-09-17 22:41:00,41,D04,Product changeover,Setup,Planned
+DT-006319,RUN-02006,2025-09-17 22:47:00,2025-09-17 23:17:00,30,D03,Auger filler jam,Equipment,Unplanned
+DT-006320,RUN-02006,2025-09-18 02:52:00,2025-09-18 02:57:00,5,D07,Weight check / adjustment,Quality,Unplanned
+DT-006321,RUN-02006,2025-09-18 04:14:00,2025-09-18 04:30:00,16,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006331,RUN-02009,2025-09-18 10:54:00,2025-09-18 11:03:00,9,D06,Powder material shortage,Material,Unplanned
+DT-006332,RUN-02009,2025-09-18 11:36:00,2025-09-18 11:43:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006333,RUN-02009,2025-09-18 11:55:00,2025-09-18 12:09:00,14,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006341,RUN-02012,2025-09-18 16:15:00,2025-09-18 16:24:00,9,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006342,RUN-02012,2025-09-18 17:14:00,2025-09-18 17:34:00,20,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006343,RUN-02012,2025-09-18 19:36:00,2025-09-18 19:56:00,20,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006344,RUN-02012,2025-09-18 21:13:00,2025-09-18 21:29:00,16,D07,Weight check / adjustment,Quality,Unplanned
+DT-006351,RUN-02015,2025-09-18 22:01:00,2025-09-18 22:16:00,15,D03,Auger filler jam,Equipment,Unplanned
+DT-006352,RUN-02015,2025-09-18 22:27:00,2025-09-18 23:06:00,39,D09,Compressed air interruption,Utility,Unplanned
+DT-006353,RUN-02015,2025-09-18 23:07:00,2025-09-18 23:35:00,28,D06,Powder material shortage,Material,Unplanned
+DT-006354,RUN-02015,2025-09-18 23:55:00,2025-09-19 00:19:00,24,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006355,RUN-02015,2025-09-19 04:31:00,2025-09-19 04:56:00,25,D03,Auger filler jam,Equipment,Unplanned
+DT-006356,RUN-02015,2025-09-19 05:15:00,2025-09-19 05:50:00,35,D06,Powder material shortage,Material,Unplanned
+DT-006360,RUN-02018,2025-09-19 06:08:00,2025-09-19 06:35:00,27,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006361,RUN-02018,2025-09-19 08:19:00,2025-09-19 08:42:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006362,RUN-02018,2025-09-19 09:41:00,2025-09-19 10:00:00,19,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-006363,RUN-02018,2025-09-19 12:11:00,2025-09-19 12:19:00,8,D07,Weight check / adjustment,Quality,Unplanned
+DT-006364,RUN-02018,2025-09-19 12:56:00,2025-09-19 13:04:00,8,D03,Auger filler jam,Equipment,Unplanned
+DT-006367,RUN-02021,2025-09-19 14:00:00,2025-09-19 14:30:00,30,D04,Product changeover,Setup,Planned
+DT-006368,RUN-02021,2025-09-19 15:01:00,2025-09-19 15:24:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006369,RUN-02021,2025-09-19 19:26:00,2025-09-19 19:52:00,26,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-006378,RUN-02024,2025-09-19 22:00:00,2025-09-19 22:35:00,35,D04,Product changeover,Setup,Planned
+DT-006379,RUN-02024,2025-09-20 03:53:00,2025-09-20 04:20:00,27,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006380,RUN-02024,2025-09-20 05:15:00,2025-09-20 05:29:00,14,D03,Auger filler jam,Equipment,Unplanned
+DT-006386,RUN-02027,2025-09-20 06:00:00,2025-09-20 06:42:00,42,D04,Product changeover,Setup,Planned
+DT-006387,RUN-02027,2025-09-20 08:56:00,2025-09-20 09:03:00,7,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006388,RUN-02027,2025-09-20 09:39:00,2025-09-20 09:56:00,17,D07,Weight check / adjustment,Quality,Unplanned
+DT-006389,RUN-02027,2025-09-20 12:05:00,2025-09-20 12:24:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006390,RUN-02027,2025-09-20 13:35:00,2025-09-20 13:46:00,11,D05,Film roll replacement,Setup,Planned
+DT-006394,RUN-02030,2025-09-20 14:00:00,2025-09-20 14:24:00,24,D04,Product changeover,Setup,Planned
+DT-006395,RUN-02030,2025-09-20 20:09:00,2025-09-20 20:30:00,21,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006396,RUN-02030,2025-09-20 20:55:00,2025-09-20 21:08:00,13,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006397,RUN-02030,2025-09-20 21:19:00,2025-09-20 21:24:00,5,D11,Downstream carton packing blockage,Flow,Unplanned
+DT-006398,RUN-02030,2025-09-20 21:35:00,2025-09-20 21:45:00,10,D07,Weight check / adjustment,Quality,Unplanned
+DT-006403,RUN-02033,2025-09-20 22:50:00,2025-09-20 23:11:00,21,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006404,RUN-02033,2025-09-21 01:21:00,2025-09-21 01:44:00,23,D06,Powder material shortage,Material,Unplanned
+DT-006405,RUN-02033,2025-09-21 01:49:00,2025-09-21 02:00:00,11,D05,Film roll replacement,Setup,Planned
+DT-006415,RUN-02036,2025-09-22 12:12:00,2025-09-22 12:23:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006428,RUN-02042,2025-09-22 22:25:00,2025-09-22 22:54:00,29,D06,Powder material shortage,Material,Unplanned
+DT-006429,RUN-02042,2025-09-23 00:07:00,2025-09-23 00:14:00,7,D05,Film roll replacement,Setup,Planned
+DT-006430,RUN-02042,2025-09-23 03:28:00,2025-09-23 03:52:00,24,D03,Auger filler jam,Equipment,Unplanned
+DT-006431,RUN-02042,2025-09-23 04:29:00,2025-09-23 04:52:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006432,RUN-02042,2025-09-23 05:27:00,2025-09-23 05:37:00,10,D05,Film roll replacement,Setup,Planned
+DT-006439,RUN-02045,2025-09-23 06:54:00,2025-09-23 07:18:00,24,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006440,RUN-02045,2025-09-23 08:16:00,2025-09-23 08:24:00,8,D03,Auger filler jam,Equipment,Unplanned
+DT-006445,RUN-02048,2025-09-23 18:47:00,2025-09-23 19:05:00,18,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-006446,RUN-02048,2025-09-23 19:45:00,2025-09-23 19:55:00,10,D09,Compressed air interruption,Utility,Unplanned
+DT-006447,RUN-02048,2025-09-23 20:00:00,2025-09-23 20:21:00,21,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006448,RUN-02048,2025-09-23 21:10:00,2025-09-23 21:27:00,17,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006449,RUN-02048,2025-09-23 21:48:00,2025-09-23 21:55:00,7,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006461,RUN-02051,2025-09-23 22:39:00,2025-09-23 22:50:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006462,RUN-02051,2025-09-24 02:33:00,2025-09-24 02:44:00,11,D05,Film roll replacement,Setup,Planned
+DT-006463,RUN-02051,2025-09-24 03:03:00,2025-09-24 03:17:00,14,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-006464,RUN-02051,2025-09-24 04:28:00,2025-09-24 04:49:00,21,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006474,RUN-02054,2025-09-24 08:17:00,2025-09-24 08:46:00,29,D09,Compressed air interruption,Utility,Unplanned
+DT-006475,RUN-02054,2025-09-24 08:53:00,2025-09-24 09:05:00,12,D05,Film roll replacement,Setup,Planned
+DT-006476,RUN-02054,2025-09-24 11:31:00,2025-09-24 11:52:00,21,D03,Auger filler jam,Equipment,Unplanned
+DT-006477,RUN-02054,2025-09-24 12:03:00,2025-09-24 12:15:00,12,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-006485,RUN-02057,2025-09-24 14:00:00,2025-09-24 14:25:00,25,D04,Product changeover,Setup,Planned
+DT-006486,RUN-02057,2025-09-24 16:12:00,2025-09-24 16:17:00,5,D05,Film roll replacement,Setup,Planned
+DT-006490,RUN-02060,2025-09-24 22:00:00,2025-09-24 22:30:00,30,D04,Product changeover,Setup,Planned
+DT-006491,RUN-02060,2025-09-25 02:30:00,2025-09-25 02:49:00,19,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006492,RUN-02060,2025-09-25 04:05:00,2025-09-25 04:17:00,12,D05,Film roll replacement,Setup,Planned
+DT-006500,RUN-02063,2025-09-25 06:18:00,2025-09-25 06:29:00,11,D07,Weight check / adjustment,Quality,Unplanned
+DT-006501,RUN-02063,2025-09-25 06:55:00,2025-09-25 07:11:00,16,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006502,RUN-02063,2025-09-25 07:32:00,2025-09-25 07:53:00,21,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006503,RUN-02063,2025-09-25 13:23:00,2025-09-25 13:31:00,8,D07,Weight check / adjustment,Quality,Unplanned
+DT-006510,RUN-02066,2025-09-25 16:04:00,2025-09-25 16:14:00,10,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006511,RUN-02066,2025-09-25 17:12:00,2025-09-25 17:22:00,10,D05,Film roll replacement,Setup,Planned
+DT-006512,RUN-02066,2025-09-25 17:33:00,2025-09-25 17:54:00,21,D06,Powder material shortage,Material,Unplanned
+DT-006513,RUN-02066,2025-09-25 21:06:00,2025-09-25 21:23:00,17,D03,Auger filler jam,Equipment,Unplanned
+DT-006524,RUN-02069,2025-09-25 22:00:00,2025-09-25 22:17:00,17,D04,Product changeover,Setup,Planned
+DT-006525,RUN-02069,2025-09-26 04:11:00,2025-09-26 04:21:00,10,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006526,RUN-02069,2025-09-26 04:37:00,2025-09-26 04:57:00,20,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006527,RUN-02069,2025-09-26 05:13:00,2025-09-26 05:38:00,25,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006535,RUN-02072,2025-09-26 10:41:00,2025-09-26 10:52:00,11,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006536,RUN-02072,2025-09-26 10:55:00,2025-09-26 11:21:00,26,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-006537,RUN-02072,2025-09-26 11:23:00,2025-09-26 11:57:00,34,D06,Powder material shortage,Material,Unplanned
+DT-006545,RUN-02075,2025-09-26 14:00:00,2025-09-26 14:17:00,17,D04,Product changeover,Setup,Planned
+DT-006546,RUN-02075,2025-09-26 19:22:00,2025-09-26 19:48:00,26,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006547,RUN-02075,2025-09-26 20:16:00,2025-09-26 20:40:00,24,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006556,RUN-02078,2025-09-26 22:45:00,2025-09-26 22:59:00,14,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-006557,RUN-02078,2025-09-27 00:08:00,2025-09-27 00:21:00,13,D03,Auger filler jam,Equipment,Unplanned
+DT-006558,RUN-02078,2025-09-27 01:14:00,2025-09-27 01:19:00,5,D05,Film roll replacement,Setup,Planned
+DT-006559,RUN-02078,2025-09-27 02:32:00,2025-09-27 02:57:00,25,D03,Auger filler jam,Equipment,Unplanned
+DT-006560,RUN-02078,2025-09-27 03:41:00,2025-09-27 03:52:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006561,RUN-02078,2025-09-27 04:45:00,2025-09-27 04:51:00,6,D05,Film roll replacement,Setup,Planned
+DT-006564,RUN-02081,2025-09-27 10:33:00,2025-09-27 10:47:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006565,RUN-02081,2025-09-27 11:12:00,2025-09-27 11:20:00,8,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-006566,RUN-02081,2025-09-27 11:21:00,2025-09-27 11:35:00,14,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006567,RUN-02081,2025-09-27 12:06:00,2025-09-27 12:20:00,14,D06,Powder material shortage,Material,Unplanned
+DT-006568,RUN-02081,2025-09-27 13:20:00,2025-09-27 13:43:00,23,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006576,RUN-02084,2025-09-27 14:00:00,2025-09-27 14:34:00,34,D04,Product changeover,Setup,Planned
+DT-006577,RUN-02084,2025-09-27 15:00:00,2025-09-27 15:35:00,35,D06,Powder material shortage,Material,Unplanned
+DT-006578,RUN-02084,2025-09-27 15:44:00,2025-09-27 15:51:00,7,D05,Film roll replacement,Setup,Planned
+DT-006579,RUN-02084,2025-09-27 16:11:00,2025-09-27 16:24:00,13,D07,Weight check / adjustment,Quality,Unplanned
+DT-006580,RUN-02084,2025-09-27 16:32:00,2025-09-27 16:56:00,24,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006581,RUN-02084,2025-09-27 16:57:00,2025-09-27 17:08:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006586,RUN-02087,2025-09-28 01:22:00,2025-09-28 01:45:00,23,D11,Downstream carton packing blockage,Flow,Unplanned
+DT-006587,RUN-02087,2025-09-28 01:46:00,2025-09-28 01:57:00,11,D07,Weight check / adjustment,Quality,Unplanned
+DT-006588,RUN-02087,2025-09-28 03:46:00,2025-09-28 04:10:00,24,D10,Cleaning / sanitation during production,Sanitation,Planned
+DT-006591,RUN-02090,2025-09-29 08:23:00,2025-09-29 08:36:00,13,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006592,RUN-02090,2025-09-29 08:41:00,2025-09-29 09:02:00,21,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006593,RUN-02090,2025-09-29 09:29:00,2025-09-29 09:38:00,9,D05,Film roll replacement,Setup,Planned
+DT-006602,RUN-02093,2025-09-29 18:54:00,2025-09-29 19:33:00,39,D09,Compressed air interruption,Utility,Unplanned
+DT-006603,RUN-02093,2025-09-29 19:39:00,2025-09-29 19:53:00,14,D01,Film feeding / tracking issue,Equipment,Unplanned
+DT-006604,RUN-02093,2025-09-29 20:20:00,2025-09-29 20:46:00,26,D06,Powder material shortage,Material,Unplanned
+DT-006605,RUN-02093,2025-09-29 20:47:00,2025-09-29 21:00:00,13,D03,Auger filler jam,Equipment,Unplanned
+DT-006614,RUN-02096,2025-09-30 05:24:00,2025-09-30 05:32:00,8,D05,Film roll replacement,Setup,Planned
+DT-006623,RUN-02099,2025-09-30 06:00:00,2025-09-30 06:10:00,10,D05,Film roll replacement,Setup,Planned
+DT-006624,RUN-02099,2025-09-30 06:13:00,2025-09-30 06:41:00,28,D08,Sensor / photoeye fault,Equipment,Unplanned
+DT-006625,RUN-02099,2025-09-30 09:22:00,2025-09-30 09:39:00,17,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006626,RUN-02099,2025-09-30 10:50:00,2025-09-30 11:01:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006632,RUN-02102,2025-09-30 18:50:00,2025-09-30 19:02:00,12,D03,Auger filler jam,Equipment,Unplanned
+DT-006633,RUN-02102,2025-09-30 19:24:00,2025-09-30 19:51:00,27,D03,Auger filler jam,Equipment,Unplanned
+DT-006634,RUN-02102,2025-09-30 19:51:00,2025-09-30 20:02:00,11,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006635,RUN-02102,2025-09-30 20:13:00,2025-09-30 20:29:00,16,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006636,RUN-02102,2025-09-30 20:42:00,2025-09-30 21:02:00,20,D03,Auger filler jam,Equipment,Unplanned
+DT-006644,RUN-02105,2025-10-01 02:45:00,2025-10-01 02:51:00,6,D05,Film roll replacement,Setup,Planned
+DT-006645,RUN-02105,2025-10-01 03:38:00,2025-10-01 04:02:00,24,D02,Sealing jaw / heater fault,Equipment,Unplanned
+DT-006646,RUN-02105,2025-10-01 04:26:00,2025-10-01 04:38:00,12,D09,Compressed air interruption,Utility,Unplanned

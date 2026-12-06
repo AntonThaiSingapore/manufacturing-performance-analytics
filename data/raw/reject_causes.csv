@@ -1,0 +1,6 @@
+reject_code,reject_cause
+R01,Underweight
+R02,Overweight
+R03,Poor sealing
+R04,Damaged sachet
+R05,Coding defect

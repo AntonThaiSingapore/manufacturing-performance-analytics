@@ -1,0 +1,17 @@
+[theme]
+base = "dark"
+primaryColor = "#63E6BF"
+backgroundColor = "#0B1424"
+secondaryBackgroundColor = "#14233A"
+textColor = "#EDF4FF"
+font = "sans-serif"
+
+[server]
+address = "127.0.0.1"
+enableWebsocketCompression = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
